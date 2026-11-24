@@ -247,20 +247,7 @@
 		"recognition_count": 0,
 		"arrest_count": 0,
 		"reports": {
-			"summary": {
-				"command": "RTS RECRUITS",
-				"assignment_date": "9/30/2026",
-				"ethnicity": "ASIAN",
-				"rank_desc": "POLICE OFFICER",
-				"shield_no": "",
-				"appt_date": "9/30/2026"
-			},
-			"ranks": [],
-			"documents": [],
-			"disciplineHistory": [],
-			"discipline": [],
-			"arrests": {},
-			"awards": []
+			"discipline": []
 		},
 		"command": "RTS RECRUITS"
 	},
@@ -350,7 +337,8 @@
 		"arrest_count": 10,
 		"reports": {
 			"discipline": []
-		}
+		},
+		"command": "046 PRECINCT"
 	},
 	{
 		"taxid": 985169,
@@ -830,9 +818,32 @@
 		"shield_no": "620",
 		"appt_date": "1/17/2023",
 		"recognition_count": 0,
-		"arrest_count": 11,
+		"arrest_count": 12,
 		"reports": {
-			"discipline": []
+			"summary": {
+				"command": "TRANSIT DISTRICT 20",
+				"assignment_date": "8/23/2023",
+				"ethnicity": "ASIAN",
+				"rank_desc": "POLICE OFFICER",
+				"shield_no": "620",
+				"appt_date": "1/17/2023"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "1/17/2023",
+					"shield_no": "620"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 1,
+				"misdemeanor": 8,
+				"violation": 3
+			},
+			"awards": []
 		},
 		"command": "TRANSIT DISTRICT 20"
 	},
@@ -1359,7 +1370,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 10,
-				"misdemeanor": 29,
+				"misdemeanor": 30,
 				"violation": 3
 			},
 			"awards": []
@@ -1415,32 +1426,8 @@
 		"recognition_count": 0,
 		"arrest_count": 24,
 		"reports": {
-			"summary": {
-				"command": "TRANSIT DISTRICT 32",
-				"assignment_date": "5/10/2021",
-				"ethnicity": "ASIAN",
-				"rank_desc": "POLICE OFFICER",
-				"shield_no": "13235",
-				"appt_date": "11/2/2020"
-			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "11/2/2020",
-					"shield_no": "13235"
-				}
-			],
-			"documents": [],
-			"disciplineHistory": [],
-			"discipline": [],
-			"arrests": {
-				"felony": 6,
-				"misdemeanor": 15,
-				"violation": 3
-			},
-			"awards": []
-		},
-		"command": "TRANSIT DISTRICT 32"
+			"discipline": []
+		}
 	},
 	{
 		"taxid": 975923,
@@ -2182,8 +2169,28 @@
 		"recognition_count": 0,
 		"arrest_count": 0,
 		"reports": {
-			"discipline": []
-		}
+			"summary": {
+				"command": "RTS RECRUITS",
+				"assignment_date": "7/22/2026",
+				"ethnicity": "ASIAN",
+				"rank_desc": "POLICE OFFICER",
+				"shield_no": "16627",
+				"appt_date": "7/22/2026"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "7/22/2026",
+					"shield_no": "16627"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {},
+			"awards": []
+		},
+		"command": "RTS RECRUITS"
 	},
 	{
 		"taxid": 986189,
@@ -2346,29 +2353,7 @@
 		"recognition_count": 0,
 		"arrest_count": 33,
 		"reports": {
-			"summary": {
-				"command": "TRANSIT DISTRICT 32",
-				"assignment_date": "9/10/2026",
-				"ethnicity": "ASIAN",
-				"rank_desc": "POLICE OFFICER",
-				"shield_no": "18787",
-				"appt_date": "1/3/2024"
-			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "1/3/2024",
-					"shield_no": "18787"
-				}
-			],
-			"documents": [],
-			"disciplineHistory": [],
-			"discipline": [],
-			"arrests": {
-				"misdemeanor": 21,
-				"violation": 12
-			},
-			"awards": []
+			"discipline": []
 		},
 		"command": "TRANSIT DISTRICT 32"
 	},
@@ -3035,29 +3020,7 @@
 		"recognition_count": 0,
 		"arrest_count": 15,
 		"reports": {
-			"summary": {
-				"command": "079 PRECINCT",
-				"assignment_date": "6/22/2026",
-				"ethnicity": "BLACK",
-				"rank_desc": "POLICE OFFICER",
-				"shield_no": "18083",
-				"appt_date": "2/3/2025"
-			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "2/3/2025",
-					"shield_no": "18083"
-				}
-			],
-			"documents": [],
-			"disciplineHistory": [],
-			"discipline": [],
-			"arrests": {
-				"felony": 3,
-				"misdemeanor": 12
-			},
-			"awards": []
+			"discipline": []
 		},
 		"command": "079 PRECINCT"
 	},
@@ -3093,7 +3056,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 22,
-				"misdemeanor": 63,
+				"misdemeanor": 64,
 				"other": 1,
 				"violation": 2
 			},
@@ -3509,29 +3472,7 @@
 		"recognition_count": 0,
 		"arrest_count": 33,
 		"reports": {
-			"summary": {
-				"command": "044 PRECINCT",
-				"assignment_date": "6/22/2026",
-				"ethnicity": "WHITE",
-				"rank_desc": "POLICE OFFICER",
-				"shield_no": "6021",
-				"appt_date": "1/29/2025"
-			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "1/29/2025",
-					"shield_no": "6021"
-				}
-			],
-			"documents": [],
-			"disciplineHistory": [],
-			"discipline": [],
-			"arrests": {
-				"felony": 14,
-				"misdemeanor": 19
-			},
-			"awards": []
+			"discipline": []
 		},
 		"command": "044 PRECINCT"
 	},
@@ -3762,7 +3703,34 @@
 		"recognition_count": 0,
 		"arrest_count": 67,
 		"reports": {
-			"discipline": []
+			"summary": {
+				"command": "UNIFORMED PROMOTIONS TRN UNIT",
+				"assignment_date": "10/30/2026",
+				"ethnicity": "BLACK",
+				"rank_desc": "SERGEANT",
+				"shield_no": "2120",
+				"appt_date": "7/8/2015"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "7/8/2015",
+					"shield_no": "20787"
+				},
+				{
+					"rank": "SERGEANT",
+					"date": "10/30/2026",
+					"shield_no": "2120"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 22,
+				"misdemeanor": 45
+			},
+			"awards": []
 		},
 		"command": "UNIFORMED PROMOTIONS TRN UNIT"
 	},
@@ -3939,7 +3907,57 @@
 		"recognition_count": 5,
 		"arrest_count": 236,
 		"reports": {
-			"discipline": []
+			"summary": {
+				"command": "BRONX CHILD ABUSE SQUAD",
+				"assignment_date": "2/16/2026",
+				"ethnicity": "HISPANIC",
+				"rank_desc": "DETECTIVE 3RD GRADE",
+				"shield_no": "3768",
+				"appt_date": "1/7/2008"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "1/7/2008",
+					"shield_no": "28219"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "9/28/2017",
+					"shield_no": "3768"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"infraction": 2,
+				"felony": 96,
+				"misdemeanor": 135,
+				"violation": 3
+			},
+			"awards": [
+				{
+					"date": "12/19/2010",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "12/19/2010",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "11/24/2010",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "3/27/2009",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "12/16/2008",
+					"name": "EXCELLENT POLICE DUTY"
+				}
+			]
 		},
 		"command": "BRONX CHILD ABUSE SQUAD"
 	},
@@ -4061,118 +4079,8 @@
 		"recognition_count": 20,
 		"arrest_count": 226,
 		"reports": {
-			"summary": {
-				"command": "EMER SERV SQ 08",
-				"assignment_date": "4/23/2015",
-				"ethnicity": "WHITE",
-				"rank_desc": "DETECTIVE SPECIALIST",
-				"shield_no": "4800",
-				"appt_date": "1/10/2007"
-			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "1/10/2007",
-					"shield_no": "22802"
-				},
-				{
-					"rank": "DETECTIVE",
-					"date": "11/21/2017",
-					"shield_no": "4800"
-				}
-			],
-			"documents": [],
-			"disciplineHistory": [],
-			"discipline": [],
-			"arrests": {
-				"felony": 62,
-				"misdemeanor": 160,
-				"violation": 4
-			},
-			"awards": [
-				{
-					"date": "11/18/2022",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "10/12/2022",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "9/2/2019",
-					"name": "HONORABLE MENTION"
-				},
-				{
-					"date": "9/2/2019",
-					"name": "MEDAL FOR VALOR"
-				},
-				{
-					"date": "3/15/2014",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "7/17/2013",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "5/31/2013",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "5/31/2013",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "11/28/2012",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "8/7/2012",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "12/30/2011",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "8/6/2011",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "6/24/2011",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "5/12/2011",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "9/9/2010",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "7/24/2010",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "7/11/2010",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "6/23/2010",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "12/31/2008",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "12/1/2008",
-					"name": "COMMENDATION"
-				}
-			]
-		},
-		"command": "EMER SERV SQ 08"
+			"discipline": []
+		}
 	},
 	{
 		"taxid": 939620,
@@ -6433,185 +6341,8 @@
 		"recognition_count": 38,
 		"arrest_count": 283,
 		"reports": {
-			"summary": {
-				"command": "052 DET SQUAD",
-				"assignment_date": "5/9/2026",
-				"ethnicity": "HISPANIC",
-				"rank_desc": "POLICE OFFICER",
-				"shield_no": "7711",
-				"appt_date": "10/18/2017"
-			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "10/18/2017",
-					"shield_no": "7711"
-				}
-			],
-			"documents": [],
-			"disciplineHistory": [],
-			"discipline": [],
-			"arrests": {
-				"felony": 96,
-				"misdemeanor": 186,
-				"violation": 1
-			},
-			"awards": [
-				{
-					"date": "7/15/2025",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "7/13/2025",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "7/8/2025",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "7/7/2025",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "6/5/2025",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "6/1/2025",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "5/25/2025",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "4/15/2025",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "3/17/2025",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "2/20/2025",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "2/10/2025",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "1/14/2025",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "1/9/2025",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "12/23/2024",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "12/17/2024",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "11/25/2024",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "11/12/2024",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "9/25/2024",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "8/1/2024",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "7/23/2024",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "5/21/2024",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "3/5/2024",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "3/3/2024",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "3/3/2024",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "2/20/2024",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "2/7/2024",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "2/1/2024",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "11/12/2023",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "11/9/2023",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "10/8/2023",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "10/5/2023",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "9/3/2023",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "6/7/2023",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "5/17/2023",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "11/11/2022",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "11/2/2021",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "8/17/2021",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "4/1/2019",
-					"name": "EXCELLENT POLICE DUTY"
-				}
-			]
-		},
-		"command": "052 DET SQUAD"
+			"discipline": []
+		}
 	},
 	{
 		"taxid": 956310,
@@ -7808,8 +7539,7 @@
 		"arrest_count": 68,
 		"reports": {
 			"discipline": []
-		},
-		"command": "FLEET SERVICES DIVISION SECURITY UNIT"
+		}
 	},
 	{
 		"taxid": 980246,
@@ -7842,7 +7572,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 22,
+				"felony": 23,
 				"misdemeanor": 48,
 				"other": 2
 			},
@@ -7920,7 +7650,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 47,
+				"felony": 48,
 				"misdemeanor": 69
 			},
 			"awards": [
@@ -7944,174 +7674,8 @@
 		"recognition_count": 34,
 		"arrest_count": 239,
 		"reports": {
-			"summary": {
-				"command": "CRIMINAL INTELLIGENCE SECTION",
-				"assignment_date": "7/5/2024",
-				"ethnicity": "WHITE",
-				"rank_desc": "DETECTIVE 3RD GRADE",
-				"shield_no": "3631",
-				"appt_date": "7/11/2005"
-			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "7/11/2005",
-					"shield_no": "2554"
-				},
-				{
-					"rank": "DETECTIVE",
-					"date": "6/10/2021",
-					"shield_no": "3631"
-				}
-			],
-			"documents": [],
-			"disciplineHistory": [],
-			"discipline": [],
-			"arrests": {
-				"felony": 94,
-				"misdemeanor": 137,
-				"violation": 8
-			},
-			"awards": [
-				{
-					"date": "11/29/2022",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "10/12/2022",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "9/24/2022",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "9/22/2022",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "9/14/2022",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "8/18/2022",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "7/19/2022",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "5/4/2022",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "4/20/2022",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "4/6/2022",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "3/1/2022",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "12/8/2021",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "10/18/2021",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "10/14/2021",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "9/8/2021",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "8/16/2021",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "8/10/2021",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "8/3/2021",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "5/11/2021",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "3/11/2019",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "2/8/2019",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "6/13/2018",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "4/10/2018",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "9/22/2017",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "7/12/2017",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "5/30/2017",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "4/14/2017",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "12/9/2016",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "1/26/2016",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "7/1/2015",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "4/15/2015",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "10/6/2014",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "3/25/2014",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "10/14/2013",
-					"name": "MERITORIOUS POLICE DUTY"
-				}
-			]
-		},
-		"command": "CRIMINAL INTELLIGENCE SECTION"
+			"discipline": []
+		}
 	},
 	{
 		"taxid": 970907,
@@ -8167,7 +7731,7 @@
 		"shield_no": "7645",
 		"appt_date": "10/25/2023",
 		"recognition_count": 2,
-		"arrest_count": 82,
+		"arrest_count": 84,
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 2",
@@ -8366,87 +7930,7 @@
 		"recognition_count": 14,
 		"arrest_count": 113,
 		"reports": {
-			"summary": {
-				"command": "STRATEGIC RESP GRP 3 BROOKLYN",
-				"assignment_date": "10/16/2024",
-				"ethnicity": "WHITE",
-				"rank_desc": "POLICE OFFICER",
-				"shield_no": "13541",
-				"appt_date": "7/9/2014"
-			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "7/9/2014",
-					"shield_no": "13541"
-				}
-			],
-			"documents": [],
-			"disciplineHistory": [],
-			"discipline": [],
-			"arrests": {
-				"felony": 38,
-				"misdemeanor": 70,
-				"violation": 5
-			},
-			"awards": [
-				{
-					"date": "9/1/2018",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "8/20/2018",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "7/21/2018",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "4/15/2018",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "1/29/2018",
-					"name": "MERITORIOUS POLICE DUTY"
-				},
-				{
-					"date": "1/27/2018",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "11/20/2017",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "5/11/2017",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "2/20/2017",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "1/27/2017",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "1/25/2017",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "10/20/2016",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "7/22/2016",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "9/6/2015",
-					"name": "EXCELLENT POLICE DUTY"
-				}
-			]
+			"discipline": []
 		},
 		"command": "STRATEGIC RESP GRP 3 BROOKLYN"
 	},
