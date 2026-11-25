@@ -601,14 +601,37 @@ async function start() {
       console.info(`fetching officer details ${letter} (${officers.length})`)
       officers = await handleOfficers(officers)
 
-      if (officersRetry.size) {
-        console.info(`retrying officers with errors`, Array.from(officersRetry.keys()))
-        let retriedOfficers = await handleOfficers(Array.from(officersRetry.values()))
+      // Retry (2026-11-25): getOfficer resets officer.reports in place, so the
+      // old single retry let a failed refetch wipe a good summary (officers are
+      // queued for retry just for empty training) and left blank commands
+      // (Nov 24 2026: ~1% of the roster in both local and cloud copies).
+      // Retry copies; keep a record with a summary over one without; then up
+      // to 2 more paced passes for officers still missing their summary.
+      for (let pass = 1; pass <= 3 && officersRetry.size; pass++) {
+        const toRetry = Array.from(officersRetry.values())
+        officersRetry = new Map()
+        if (pass > 1) {
+          console.info(`retry pass ${pass}: ${toRetry.length} officers still missing summary`)
+          await new Promise(r => setTimeout(r, 30000 * pass))
+        } else {
+          console.info(`retrying officers with errors`, toRetry.map(o => o.taxid))
+        }
+        const clones = toRetry.map(o => { const c = { ...o }; delete c.reports; return c })
+        const retriedOfficers = await handleOfficers(clones)
         retriedOfficers.forEach(officer => {
           const index = officers.findIndex(o => o.taxid === officer.taxid)
-          if (index > -1) { officers[index] = officer }
+          if (index < 0) { return }
+          if (officer.reports?.summary || !officers[index].reports?.summary) {
+            officers[index] = officer
+          }
         })
+        // later passes: only officers whose kept record has no summary
+        officersRetry = new Map(
+          officers.filter(o => !o.reports?.summary).map(o => [o.taxid, o])
+        )
       }
+      const stillBlank = officers.filter(o => !o.reports?.summary).length
+      if (stillBlank) { console.error(`${letter}: ${stillBlank} officers saved without summary`) }
 
       await saveProfiles({ letter, officers })
     }
