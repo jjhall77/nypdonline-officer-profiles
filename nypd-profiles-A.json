@@ -6498,8 +6498,30 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
-			"awards": []
+			"arrests": {
+				"felony": 139,
+				"misdemeanor": 199,
+				"other": 3,
+				"violation": 4
+			},
+			"awards": [
+				{
+					"date": "11/1/2011",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "12/27/2009",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "11/19/2009",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "8/21/2009",
+					"name": "EXCELLENT POLICE DUTY"
+				}
+			]
 		},
 		"command": "OPERATIONS & ANALYSIS SECTION"
 	},
@@ -63227,6 +63249,14 @@
 			},
 			"awards": [
 				{
+					"date": "2/9/2025",
+					"name": "MERITORIOUS POLICE DUTY"
+				},
+				{
+					"date": "7/30/2024",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
 					"date": "10/19/2021",
 					"name": "MERITORIOUS POLICE DUTY"
 				},
@@ -66707,7 +66737,12 @@
 				"felony": 5,
 				"misdemeanor": 4
 			},
-			"awards": []
+			"awards": [
+				{
+					"date": "7/21/2025",
+					"name": "EXCELLENT POLICE DUTY"
+				}
+			]
 		},
 		"command": "032 PRECINCT"
 	},
@@ -104800,7 +104835,7 @@
 		"arrest_count": 20,
 		"reports": {
 			"summary": {
-				"command": "OPERATIONS DIVISION",
+				"command": "OPERATIONS UNIT",
 				"assignment_date": "11/14/2026",
 				"ethnicity": "HISPANIC",
 				"rank_desc": "POLICE OFFICER",
@@ -104823,7 +104858,7 @@
 			},
 			"awards": []
 		},
-		"command": "OPERATIONS DIVISION"
+		"command": "OPERATIONS UNIT"
 	},
 	{
 		"taxid": 980291,

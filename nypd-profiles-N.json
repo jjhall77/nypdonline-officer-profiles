@@ -424,11 +424,11 @@
 		"shield_no": "10908",
 		"appt_date": "4/13/2022",
 		"recognition_count": 9,
-		"arrest_count": 145,
+		"arrest_count": 147,
 		"reports": {
 			"summary": {
-				"command": "TRANSIT DISTRICT 1",
-				"assignment_date": "12/26/2022",
+				"command": "TRANSIT BORO MANHATTAN",
+				"assignment_date": "11/18/2026",
 				"ethnicity": "HISPANIC",
 				"rank_desc": "POLICE OFFICER",
 				"shield_no": "10908",
@@ -488,7 +488,7 @@
 				}
 			]
 		},
-		"command": "TRANSIT DISTRICT 1"
+		"command": "TRANSIT BORO MANHATTAN"
 	},
 	{
 		"taxid": 953166,
@@ -695,22 +695,6 @@
 			]
 		},
 		"command": "GUN VIOLENCE REDUCTION SQUAD Z1"
-	},
-	{
-		"taxid": 942256,
-		"full_name": "NADAL, RUBEN",
-		"first_name": "RUBEN",
-		"last_name": "NADAL",
-		"middle_initial": "",
-		"rank": "POLICE OFFICER",
-		"shield_no": "30409",
-		"appt_date": "7/10/2006",
-		"recognition_count": 1,
-		"arrest_count": 193,
-		"reports": {
-			"discipline": []
-		},
-		"command": "HOUSING PSA 8"
 	},
 	{
 		"taxid": 981635,
@@ -1579,7 +1563,29 @@
 		"recognition_count": 0,
 		"arrest_count": 19,
 		"reports": {
-			"discipline": []
+			"summary": {
+				"command": "018 PCT-MIDTOWN NO. PCT",
+				"assignment_date": "2/3/2026",
+				"ethnicity": "ASIAN",
+				"rank_desc": "POLICE OFFICER",
+				"shield_no": "13817",
+				"appt_date": "10/30/2024"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "10/30/2024",
+					"shield_no": "13817"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 5,
+				"misdemeanor": 14
+			},
+			"awards": []
 		},
 		"command": "018 PCT-MIDTOWN NO. PCT"
 	},
@@ -2103,7 +2109,7 @@
 		"shield_no": "2709",
 		"appt_date": "1/7/2008",
 		"recognition_count": 23,
-		"arrest_count": 437,
+		"arrest_count": 438,
 		"reports": {
 			"summary": {
 				"command": "IAB GROUP 54",
@@ -2134,7 +2140,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 138,
+				"felony": 139,
 				"misdemeanor": 282,
 				"violation": 17
 			},
@@ -2739,7 +2745,7 @@
 		"shield_no": "24942",
 		"appt_date": "2/24/2021",
 		"recognition_count": 9,
-		"arrest_count": 254,
+		"arrest_count": 257,
 		"reports": {
 			"summary": {
 				"command": "PBQS COMMUNITY RESPONSE TEAM",
@@ -3312,7 +3318,7 @@
 		"shield_no": "1764",
 		"appt_date": "1/9/2013",
 		"recognition_count": 0,
-		"arrest_count": 304,
+		"arrest_count": 305,
 		"reports": {
 			"summary": {
 				"command": "032 DET SQUAD",
@@ -3910,7 +3916,64 @@
 		"recognition_count": 7,
 		"arrest_count": 227,
 		"reports": {
-			"discipline": []
+			"summary": {
+				"command": "123 DETECTIVE SQUAD",
+				"assignment_date": "10/3/2022",
+				"ethnicity": "WHITE",
+				"rank_desc": "DETECTIVE 3RD GRADE",
+				"shield_no": "2294",
+				"appt_date": "7/8/2015"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "7/8/2015",
+					"shield_no": "5521"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "1/26/2024",
+					"shield_no": "2294"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 90,
+				"misdemeanor": 134,
+				"violation": 3
+			},
+			"awards": [
+				{
+					"date": "6/18/2021",
+					"name": "MERITORIOUS POLICE DUTY"
+				},
+				{
+					"date": "9/11/2020",
+					"name": "MERITORIOUS POLICE DUTY"
+				},
+				{
+					"date": "6/2/2020",
+					"name": "EXCEPTIONAL MERIT"
+				},
+				{
+					"date": "10/26/2019",
+					"name": "MERITORIOUS POLICE DUTY"
+				},
+				{
+					"date": "2/22/2019",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "2/1/2019",
+					"name": "MERITORIOUS POLICE DUTY"
+				},
+				{
+					"date": "8/2/2017",
+					"name": "EXCELLENT POLICE DUTY"
+				}
+			]
 		},
 		"command": "123 DETECTIVE SQUAD"
 	},
@@ -6295,8 +6358,8 @@
 		"arrest_count": 198,
 		"reports": {
 			"summary": {
-				"command": "BRONX COURT SECTION",
-				"assignment_date": "5/9/2026",
+				"command": "030 DET SQUAD",
+				"assignment_date": "11/21/2026",
 				"ethnicity": "WHITE",
 				"rank_desc": "DETECTIVE 3RD GRADE",
 				"shield_no": "5497",
@@ -6399,7 +6462,7 @@
 				}
 			]
 		},
-		"command": "BRONX COURT SECTION"
+		"command": "030 DET SQUAD"
 	},
 	{
 		"taxid": 957889,
@@ -7093,7 +7156,7 @@
 		"reports": {
 			"summary": {
 				"command": "MGMT ORDERS & DIRECTIVES SECTION",
-				"assignment_date": "9/8/2026",
+				"assignment_date": "11/17/2026",
 				"ethnicity": "ASIAN",
 				"rank_desc": "LIEUTENANT",
 				"shield_no": "",
@@ -7894,7 +7957,7 @@
 		"shield_no": "3412",
 		"appt_date": "7/20/2006",
 		"recognition_count": 1,
-		"arrest_count": 428,
+		"arrest_count": 432,
 		"reports": {
 			"summary": {
 				"command": "023 DET SQUAD",
@@ -9386,7 +9449,7 @@
 		"shield_no": "24948",
 		"appt_date": "2/24/2021",
 		"recognition_count": 0,
-		"arrest_count": 47,
+		"arrest_count": 48,
 		"reports": {
 			"summary": {
 				"command": "025 PRECINCT",
@@ -10974,7 +11037,7 @@
 		"shield_no": "7169",
 		"appt_date": "2/24/2021",
 		"recognition_count": 0,
-		"arrest_count": 294,
+		"arrest_count": 296,
 		"reports": {
 			"summary": {
 				"command": "PBMS COMMUNITY RESPONSE TEAM",
@@ -11100,7 +11163,7 @@
 		"shield_no": "21471",
 		"appt_date": "7/7/2021",
 		"recognition_count": 1,
-		"arrest_count": 57,
+		"arrest_count": 59,
 		"reports": {
 			"summary": {
 				"command": "NARC BORO BRONX SOUTH",
@@ -11121,7 +11184,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 27,
+				"felony": 29,
 				"misdemeanor": 29,
 				"violation": 1
 			},
@@ -12015,11 +12078,7 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {
-				"felony": 6,
-				"misdemeanor": 16,
-				"violation": 5
-			},
+			"arrests": {},
 			"awards": [
 				{
 					"date": "7/14/2023",
@@ -13055,7 +13114,7 @@
 		"shield_no": "14640",
 		"appt_date": "1/17/2024",
 		"recognition_count": 0,
-		"arrest_count": 184,
+		"arrest_count": 189,
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 20",
@@ -13077,8 +13136,8 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 9,
-				"misdemeanor": 113,
-				"violation": 62
+				"misdemeanor": 116,
+				"violation": 64
 			},
 			"awards": []
 		},
@@ -13395,8 +13454,31 @@
 		"recognition_count": 0,
 		"arrest_count": 41,
 		"reports": {
-			"discipline": []
-		}
+			"summary": {
+				"command": "HOUSING PSA 3",
+				"assignment_date": "5/7/2024",
+				"ethnicity": "BLACK",
+				"rank_desc": "POLICE OFFICER",
+				"shield_no": "31735",
+				"appt_date": "10/25/2023"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "10/25/2023",
+					"shield_no": "31735"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 14,
+				"misdemeanor": 27
+			},
+			"awards": []
+		},
+		"command": "HOUSING PSA 3"
 	},
 	{
 		"taxid": 974386,
@@ -13509,8 +13591,41 @@
 		"recognition_count": 2,
 		"arrest_count": 60,
 		"reports": {
-			"discipline": []
-		}
+			"summary": {
+				"command": "102 PRECINCT",
+				"assignment_date": "4/15/2026",
+				"ethnicity": "WHITE",
+				"rank_desc": "POLICE OFFICER",
+				"shield_no": "26087",
+				"appt_date": "7/9/2013"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "7/9/2013",
+					"shield_no": "26087"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 11,
+				"misdemeanor": 41,
+				"violation": 8
+			},
+			"awards": [
+				{
+					"date": "9/4/2015",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "3/11/2015",
+					"name": "MERITORIOUS POLICE DUTY"
+				}
+			]
+		},
+		"command": "102 PRECINCT"
 	},
 	{
 		"taxid": 972138,
@@ -13522,7 +13637,7 @@
 		"shield_no": "21726",
 		"appt_date": "7/7/2021",
 		"recognition_count": 16,
-		"arrest_count": 124,
+		"arrest_count": 125,
 		"reports": {
 			"summary": {
 				"command": "HOUSING PSA 1",
@@ -14808,7 +14923,7 @@
 		"shield_no": "15830",
 		"appt_date": "10/25/2023",
 		"recognition_count": 0,
-		"arrest_count": 38,
+		"arrest_count": 39,
 		"reports": {
 			"summary": {
 				"command": "121 PRECINCT",
@@ -15425,7 +15540,7 @@
 		"shield_no": "20218",
 		"appt_date": "12/29/2021",
 		"recognition_count": 2,
-		"arrest_count": 196,
+		"arrest_count": 198,
 		"reports": {
 			"summary": {
 				"command": "103 PRECINCT",
@@ -15446,7 +15561,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 44,
+				"felony": 46,
 				"misdemeanor": 150,
 				"other": 1,
 				"violation": 1
@@ -15903,8 +16018,67 @@
 		"recognition_count": 7,
 		"arrest_count": 61,
 		"reports": {
-			"discipline": []
-		}
+			"summary": {
+				"command": "120 PRECINCT",
+				"assignment_date": "8/28/2023",
+				"ethnicity": "WHITE",
+				"rank_desc": "SERGEANT",
+				"shield_no": "1527",
+				"appt_date": "7/9/2013"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "7/9/2013",
+					"shield_no": "17897"
+				},
+				{
+					"rank": "SERGEANT",
+					"date": "7/28/2023",
+					"shield_no": "1527"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"infraction": 3,
+				"felony": 10,
+				"misdemeanor": 44,
+				"violation": 4
+			},
+			"awards": [
+				{
+					"date": "8/30/2025",
+					"name": "MERITORIOUS POLICE DUTY"
+				},
+				{
+					"date": "1/4/2021",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "12/28/2020",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "5/22/2018",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "1/5/2018",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "2/4/2017",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "10/18/2014",
+					"name": "EXCELLENT POLICE DUTY"
+				}
+			]
+		},
+		"command": "120 PRECINCT"
 	},
 	{
 		"taxid": 949896,
@@ -16016,7 +16190,29 @@
 		"recognition_count": 0,
 		"arrest_count": 22,
 		"reports": {
-			"discipline": []
+			"summary": {
+				"command": "006 PRECINCT",
+				"assignment_date": "9/28/2026",
+				"ethnicity": "HISPANIC",
+				"rank_desc": "POLICE OFFICER",
+				"shield_no": "16361",
+				"appt_date": "7/13/2022"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "7/13/2022",
+					"shield_no": "16361"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 2,
+				"misdemeanor": 20
+			},
+			"awards": []
 		},
 		"command": "006 PRECINCT"
 	},
@@ -19392,7 +19588,7 @@
 		"shield_no": "5037",
 		"appt_date": "7/8/2008",
 		"recognition_count": 35,
-		"arrest_count": 412,
+		"arrest_count": 413,
 		"reports": {
 			"summary": {
 				"command": "SVU TRANSIT SPECIAL VICTIMS SQUAD",
@@ -20356,7 +20552,34 @@
 		"recognition_count": 0,
 		"arrest_count": 28,
 		"reports": {
-			"discipline": []
+			"summary": {
+				"command": "070 PRECINCT",
+				"assignment_date": "9/14/2026",
+				"ethnicity": "ASIAN",
+				"rank_desc": "POLICE OFFICER",
+				"shield_no": "16312",
+				"appt_date": "10/25/2023"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "10/25/2023",
+					"shield_no": "298"
+				},
+				{
+					"rank": "POLICE OFFICER",
+					"date": "12/19/2023",
+					"shield_no": "16312"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 6,
+				"misdemeanor": 22
+			},
+			"awards": []
 		},
 		"command": "070 PRECINCT"
 	},
@@ -22361,7 +22584,7 @@
 		"shield_no": "11435",
 		"appt_date": "7/19/2024",
 		"recognition_count": 0,
-		"arrest_count": 16,
+		"arrest_count": 19,
 		"reports": {
 			"summary": {
 				"command": "013 PRECINCT",
@@ -23733,7 +23956,34 @@
 		"recognition_count": 0,
 		"arrest_count": 28,
 		"reports": {
-			"discipline": []
+			"summary": {
+				"command": "TECH. ASSIST. & RESPONSE UNIT",
+				"assignment_date": "1/12/2026",
+				"ethnicity": "WHITE",
+				"rank_desc": "DETECTIVE 3RD GRADE",
+				"shield_no": "5317",
+				"appt_date": "1/7/2015"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "1/7/2015",
+					"shield_no": "16478"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "6/26/2026",
+					"shield_no": "5317"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 6,
+				"misdemeanor": 22
+			},
+			"awards": []
 		},
 		"command": "TECH. ASSIST. & RESPONSE UNIT"
 	},
@@ -25446,7 +25696,45 @@
 		"recognition_count": 2,
 		"arrest_count": 70,
 		"reports": {
-			"discipline": []
+			"summary": {
+				"command": "LEGAL BUREAU",
+				"assignment_date": "12/20/2023",
+				"ethnicity": "HISPANIC",
+				"rank_desc": "DETECTIVE SPECIALIST",
+				"shield_no": "5555",
+				"appt_date": "7/6/2010"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "7/6/2010",
+					"shield_no": "4059"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "7/31/2024",
+					"shield_no": "5555"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"infraction": 2,
+				"felony": 16,
+				"misdemeanor": 51,
+				"other": 1
+			},
+			"awards": [
+				{
+					"date": "1/31/2013",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "1/31/2013",
+					"name": "EXCELLENT POLICE DUTY"
+				}
+			]
 		},
 		"command": "LEGAL BUREAU"
 	},
@@ -25927,7 +26215,7 @@
 		"reports": {
 			"summary": {
 				"command": "DRIVER EDUCATION & TRAINING UNIT",
-				"assignment_date": "8/24/2026",
+				"assignment_date": "11/22/2026",
 				"ethnicity": "WHITE",
 				"rank_desc": "POLICE OFFICER",
 				"shield_no": "30696",
@@ -26345,7 +26633,69 @@
 		"recognition_count": 7,
 		"arrest_count": 195,
 		"reports": {
-			"discipline": []
+			"summary": {
+				"command": "CRIME SCENE UNIT",
+				"assignment_date": "10/17/2022",
+				"ethnicity": "WHITE",
+				"rank_desc": "SGT DET SQUAD",
+				"shield_no": "3363",
+				"appt_date": "1/10/2005"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "1/10/2005",
+					"shield_no": "18591"
+				},
+				{
+					"rank": "SERGEANT",
+					"date": "10/29/2010",
+					"shield_no": "3363"
+				},
+				{
+					"rank": "SGT DET SQUAD",
+					"date": "3/27/2015",
+					"shield_no": ""
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 73,
+				"misdemeanor": 99,
+				"violation": 23
+			},
+			"awards": [
+				{
+					"date": "11/18/2008",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "10/9/2007",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "1/5/2007",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "10/20/2006",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "9/16/2006",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "8/23/2006",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "7/29/2006",
+					"name": "EXCELLENT POLICE DUTY"
+				}
+			]
 		},
 		"command": "CRIME SCENE UNIT"
 	},
@@ -26644,7 +26994,7 @@
 		"shield_no": "1259",
 		"appt_date": "7/3/2024",
 		"recognition_count": 0,
-		"arrest_count": 39,
+		"arrest_count": 40,
 		"reports": {
 			"summary": {
 				"command": "110 PRECINCT",
@@ -26666,7 +27016,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 13,
-				"misdemeanor": 26
+				"misdemeanor": 27
 			},
 			"awards": []
 		},
@@ -28696,7 +29046,7 @@
 		"shield_no": "6004",
 		"appt_date": "10/30/2024",
 		"recognition_count": 0,
-		"arrest_count": 16,
+		"arrest_count": 17,
 		"reports": {
 			"summary": {
 				"command": "084 PRECINCT",
@@ -30602,7 +30952,7 @@
 		"shield_no": "12728",
 		"appt_date": "10/25/2023",
 		"recognition_count": 0,
-		"arrest_count": 16,
+		"arrest_count": 17,
 		"reports": {
 			"summary": {
 				"command": "HOUSING PSA 2",
@@ -30623,7 +30973,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 7,
+				"felony": 8,
 				"misdemeanor": 9
 			},
 			"awards": []
@@ -32475,10 +32825,82 @@
 		"shield_no": "4534",
 		"appt_date": "1/9/2012",
 		"recognition_count": 9,
-		"arrest_count": 450,
+		"arrest_count": 451,
 		"reports": {
-			"discipline": []
-		}
+			"summary": {
+				"command": "DET BORO QNS NORTH OPER",
+				"assignment_date": "11/24/2025",
+				"ethnicity": "WHITE",
+				"rank_desc": "DETECTIVE 3RD GRADE",
+				"shield_no": "4534",
+				"appt_date": "1/9/2012"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "1/9/2012",
+					"shield_no": "4964"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "5/30/2023",
+					"shield_no": "2634"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "3/10/2026",
+					"shield_no": "4534"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"infraction": 6,
+				"felony": 198,
+				"misdemeanor": 216,
+				"violation": 31
+			},
+			"awards": [
+				{
+					"date": "8/18/2017",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "1/4/2017",
+					"name": "MERITORIOUS POLICE DUTY"
+				},
+				{
+					"date": "10/7/2015",
+					"name": "MERITORIOUS POLICE DUTY"
+				},
+				{
+					"date": "9/20/2015",
+					"name": "MERITORIOUS POLICE DUTY"
+				},
+				{
+					"date": "1/21/2015",
+					"name": "MERITORIOUS POLICE DUTY"
+				},
+				{
+					"date": "1/21/2015",
+					"name": "MERITORIOUS POLICE DUTY"
+				},
+				{
+					"date": "7/10/2014",
+					"name": "MERITORIOUS POLICE DUTY"
+				},
+				{
+					"date": "4/18/2014",
+					"name": "MERITORIOUS POLICE DUTY"
+				},
+				{
+					"date": "6/12/2013",
+					"name": "EXCELLENT POLICE DUTY"
+				}
+			]
+		},
+		"command": "DET BORO QNS NORTH OPER"
 	},
 	{
 		"taxid": 966740,
@@ -35558,7 +35980,7 @@
 		"shield_no": "24932",
 		"appt_date": "7/11/2012",
 		"recognition_count": 9,
-		"arrest_count": 198,
+		"arrest_count": 200,
 		"reports": {
 			"summary": {
 				"command": "116 DOMESTIC VIOLENCE SQUAD",
@@ -36671,7 +37093,7 @@
 		"arrest_count": 13,
 		"reports": {
 			"summary": {
-				"command": "OPERATIONS UNIT",
+				"command": "OPERATIONS DIVISION",
 				"assignment_date": "11/14/2026",
 				"ethnicity": "HISPANIC",
 				"rank_desc": "POLICE OFFICER",
@@ -36694,7 +37116,7 @@
 			},
 			"awards": []
 		},
-		"command": "OPERATIONS UNIT"
+		"command": "OPERATIONS DIVISION"
 	},
 	{
 		"taxid": 967224,
@@ -38574,7 +38996,7 @@
 		"shield_no": "24408",
 		"appt_date": "12/29/2021",
 		"recognition_count": 1,
-		"arrest_count": 91,
+		"arrest_count": 92,
 		"reports": {
 			"summary": {
 				"command": "071 PRECINCT",
@@ -39209,7 +39631,7 @@
 		"shield_no": "23506",
 		"appt_date": "10/7/2015",
 		"recognition_count": 1,
-		"arrest_count": 86,
+		"arrest_count": 87,
 		"reports": {
 			"summary": {
 				"command": "033 PRECINCT",
@@ -39232,7 +39654,7 @@
 			"arrests": {
 				"infraction": 1,
 				"felony": 11,
-				"misdemeanor": 74
+				"misdemeanor": 75
 			},
 			"awards": [
 				{
@@ -40145,7 +40567,29 @@
 		"recognition_count": 0,
 		"arrest_count": 79,
 		"reports": {
-			"discipline": []
+			"summary": {
+				"command": "094 PRECINCT",
+				"assignment_date": "1/5/2023",
+				"ethnicity": "BLACK",
+				"rank_desc": "POLICE OFFICER",
+				"shield_no": "22664",
+				"appt_date": "7/13/2022"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "7/13/2022",
+					"shield_no": "22664"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 13,
+				"misdemeanor": 66
+			},
+			"awards": []
 		},
 		"command": "094 PRECINCT"
 	},

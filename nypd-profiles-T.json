@@ -11358,7 +11358,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 10,
-				"misdemeanor": 70,
+				"misdemeanor": 71,
 				"violation": 6
 			},
 			"awards": [
@@ -62669,6 +62669,14 @@
 		"recognition_count": 0,
 		"arrest_count": 30,
 		"reports": {
+			"summary": {
+				"command": "014 PCT-MIDTOWN SO. PCT",
+				"assignment_date": "8/31/2026",
+				"ethnicity": "ASIAN",
+				"rank_desc": "POLICE OFFICER",
+				"shield_no": "26853",
+				"appt_date": "7/7/2021"
+			},
 			"ranks": [
 				{
 					"rank": "POLICE OFFICER",
@@ -62679,9 +62687,13 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"felony": 11,
+				"misdemeanor": 19
+			},
 			"awards": []
-		}
+		},
+		"command": "014 PCT-MIDTOWN SO. PCT"
 	},
 	{
 		"taxid": 955602,

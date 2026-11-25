@@ -18782,7 +18782,11 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"felony": 5,
+				"misdemeanor": 65,
+				"violation": 1
+			},
 			"awards": []
 		},
 		"command": "CRITICAL RESPONSE COMMAND"
