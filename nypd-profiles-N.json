@@ -3095,7 +3095,7 @@
 		"shield_no": "24830",
 		"appt_date": "1/6/2020",
 		"recognition_count": 9,
-		"arrest_count": 156,
+		"arrest_count": 157,
 		"reports": {
 			"summary": {
 				"command": "114 PRECINCT",
@@ -3145,7 +3145,7 @@
 			],
 			"arrests": {
 				"felony": 84,
-				"misdemeanor": 71,
+				"misdemeanor": 72,
 				"violation": 1
 			},
 			"awards": [
@@ -5863,7 +5863,7 @@
 		"shield_no": "4753",
 		"appt_date": "7/9/2013",
 		"recognition_count": 0,
-		"arrest_count": 356,
+		"arrest_count": 358,
 		"reports": {
 			"summary": {
 				"command": "122 DETECTIVE SQUAD",
@@ -5889,7 +5889,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 155,
+				"felony": 157,
 				"misdemeanor": 192,
 				"violation": 9
 			},
@@ -10007,7 +10007,7 @@
 		"shield_no": "15934",
 		"appt_date": "1/7/2015",
 		"recognition_count": 0,
-		"arrest_count": 444,
+		"arrest_count": 447,
 		"reports": {
 			"summary": {
 				"command": "044 DOMESTIC VIOLENCE SQUAD",
@@ -10028,8 +10028,8 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 159,
-				"misdemeanor": 285
+				"felony": 160,
+				"misdemeanor": 287
 			},
 			"awards": []
 		},
@@ -13593,7 +13593,7 @@
 		"shield_no": "26087",
 		"appt_date": "7/9/2013",
 		"recognition_count": 2,
-		"arrest_count": 60,
+		"arrest_count": 64,
 		"reports": {
 			"summary": {
 				"command": "102 PRECINCT",
@@ -13614,8 +13614,8 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 11,
-				"misdemeanor": 41,
+				"felony": 13,
+				"misdemeanor": 43,
 				"violation": 8
 			},
 			"awards": [
@@ -16469,7 +16469,7 @@
 			"arrests": {
 				"infraction": 2,
 				"felony": 84,
-				"misdemeanor": 137,
+				"misdemeanor": 138,
 				"violation": 1
 			},
 			"awards": [
@@ -18184,6 +18184,11 @@
 					"rank": "POLICE OFFICER",
 					"date": "7/9/2007",
 					"shield_no": "17383"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "11/24/2026",
+					"shield_no": "502"
 				}
 			],
 			"documents": [],
@@ -18787,7 +18792,6 @@
 		"appt_date": "7/3/2024",
 		"recognition_count": 0,
 		"arrest_count": 18,
-		"command": "019 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "019 PRECINCT",
@@ -18812,7 +18816,8 @@
 				"misdemeanor": 14
 			},
 			"awards": []
-		}
+		},
+		"command": "019 PRECINCT"
 	},
 	{
 		"taxid": 983581,
@@ -20593,8 +20598,8 @@
 		"first_name": "WILLIE",
 		"last_name": "NG",
 		"middle_initial": "",
-		"rank": "POLICE OFFICER",
-		"shield_no": "15673",
+		"rank": "DETECTIVE 3RD GRADE",
+		"shield_no": "1990",
 		"appt_date": "1/7/2015",
 		"recognition_count": 0,
 		"arrest_count": 31,
@@ -20603,8 +20608,8 @@
 				"command": "CRIME SCENE UNIT",
 				"assignment_date": "1/12/2026",
 				"ethnicity": "ASIAN",
-				"rank_desc": "POLICE OFFICER",
-				"shield_no": "15673",
+				"rank_desc": "DETECTIVE 3RD GRADE",
+				"shield_no": "1990",
 				"appt_date": "1/7/2015"
 			},
 			"ranks": [
@@ -20612,6 +20617,11 @@
 					"rank": "POLICE OFFICER",
 					"date": "1/7/2015",
 					"shield_no": "15673"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "11/24/2026",
+					"shield_no": "1990"
 				}
 			],
 			"documents": [],
@@ -25428,7 +25438,6 @@
 		"appt_date": "7/13/2016",
 		"recognition_count": 0,
 		"arrest_count": 31,
-		"command": "NARC BORO QUEENS SOUTH",
 		"reports": {
 			"summary": {
 				"command": "NARC BORO QUEENS SOUTH",
@@ -25453,7 +25462,8 @@
 				"misdemeanor": 23
 			},
 			"awards": []
-		}
+		},
+		"command": "NARC BORO QUEENS SOUTH"
 	},
 	{
 		"taxid": 980072,
@@ -33362,7 +33372,7 @@
 		"shield_no": "3744",
 		"appt_date": "10/7/2015",
 		"recognition_count": 3,
-		"arrest_count": 289,
+		"arrest_count": 291,
 		"reports": {
 			"summary": {
 				"command": "045 DET SQUAD",
@@ -33388,8 +33398,8 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 95,
-				"misdemeanor": 194
+				"felony": 96,
+				"misdemeanor": 195
 			},
 			"awards": [
 				{
@@ -35025,8 +35035,8 @@
 			"discipline": [],
 			"arrests": {
 				"infraction": 1,
-				"felony": 34,
-				"misdemeanor": 162,
+				"felony": 37,
+				"misdemeanor": 163,
 				"other": 1,
 				"violation": 3
 			},
@@ -36658,7 +36668,7 @@
 		"first_name": "DAVID",
 		"last_name": "NUNEZ",
 		"middle_initial": "E",
-		"rank": "SERGEANT",
+		"rank": "SGT SPECIAL ASSIGN",
 		"shield_no": "477",
 		"appt_date": "10/7/2015",
 		"recognition_count": 7,
@@ -36668,7 +36678,7 @@
 				"command": "PSB COMMUNITY RESPONSE TEAM",
 				"assignment_date": "6/20/2025",
 				"ethnicity": "HISPANIC",
-				"rank_desc": "SERGEANT",
+				"rank_desc": "SGT SPECIAL ASSIGN",
 				"shield_no": "477",
 				"appt_date": "10/7/2015"
 			},
@@ -37689,7 +37699,6 @@
 		"appt_date": "11/2/2020",
 		"recognition_count": 0,
 		"arrest_count": 85,
-		"command": "047 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "047 PRECINCT",
@@ -37714,7 +37723,8 @@
 				"misdemeanor": 52
 			},
 			"awards": []
-		}
+		},
+		"command": "047 PRECINCT"
 	},
 	{
 		"taxid": 955264,
@@ -39503,8 +39513,8 @@
 		"first_name": "MARLENNE",
 		"last_name": "NUNEZCABRERA",
 		"middle_initial": "M",
-		"rank": "SERGEANT",
-		"shield_no": "1861",
+		"rank": "LIEUTENANT",
+		"shield_no": "",
 		"appt_date": "7/9/2013",
 		"recognition_count": 1,
 		"arrest_count": 66,
@@ -39532,6 +39542,11 @@
 					"rank": "SERGEANT",
 					"date": "7/30/2021",
 					"shield_no": "1861"
+				},
+				{
+					"rank": "LIEUTENANT",
+					"date": "11/24/2026",
+					"shield_no": ""
 				}
 			],
 			"documents": [],
