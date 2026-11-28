@@ -2144,7 +2144,6 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 30,
-		"command": "068 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "068 PRECINCT",
@@ -2169,7 +2168,8 @@
 				"misdemeanor": 15
 			},
 			"awards": []
-		}
+		},
+		"command": "068 PRECINCT"
 	},
 	{
 		"taxid": 985038,
@@ -2278,58 +2278,6 @@
 			]
 		},
 		"command": "PROPERTY CLERK DIVISION"
-	},
-	{
-		"taxid": 970276,
-		"full_name": "VALDEZ, EDWIN F",
-		"first_name": "EDWIN",
-		"last_name": "VALDEZ",
-		"middle_initial": "F",
-		"rank": "POLICE OFFICER",
-		"shield_no": "25764",
-		"appt_date": "11/2/2020",
-		"recognition_count": 3,
-		"arrest_count": 87,
-		"reports": {
-			"summary": {
-				"command": "001 DET SQUAD",
-				"assignment_date": "9/30/2026",
-				"ethnicity": "HISPANIC",
-				"rank_desc": "POLICE OFFICER",
-				"shield_no": "25764",
-				"appt_date": "11/2/2020"
-			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "11/2/2020",
-					"shield_no": "25764"
-				}
-			],
-			"documents": [],
-			"disciplineHistory": [],
-			"discipline": [],
-			"arrests": {
-				"felony": 19,
-				"misdemeanor": 57,
-				"violation": 13
-			},
-			"awards": [
-				{
-					"date": "4/4/2022",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "8/1/2021",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "8/1/2021",
-					"name": "EXCELLENT POLICE DUTY"
-				}
-			]
-		},
-		"command": "001 DET SQUAD"
 	},
 	{
 		"taxid": 959328,
@@ -3607,6 +3555,58 @@
 		"command": "044 PRECINCT"
 	},
 	{
+		"taxid": 970276,
+		"full_name": "VALDEZMARTINEZ, EDWIN F",
+		"first_name": "EDWIN",
+		"last_name": "VALDEZMARTINEZ",
+		"middle_initial": "F",
+		"rank": "POLICE OFFICER",
+		"shield_no": "25764",
+		"appt_date": "11/2/2020",
+		"recognition_count": 3,
+		"arrest_count": 89,
+		"reports": {
+			"summary": {
+				"command": "001 DET SQUAD",
+				"assignment_date": "9/30/2026",
+				"ethnicity": "HISPANIC",
+				"rank_desc": "POLICE OFFICER",
+				"shield_no": "25764",
+				"appt_date": "11/2/2020"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "11/2/2020",
+					"shield_no": "25764"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 19,
+				"misdemeanor": 57,
+				"violation": 13
+			},
+			"awards": [
+				{
+					"date": "4/4/2022",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "8/1/2021",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "8/1/2021",
+					"name": "EXCELLENT POLICE DUTY"
+				}
+			]
+		},
+		"command": "001 DET SQUAD"
+	},
+	{
 		"taxid": 980247,
 		"full_name": "VALDEZRODRIGUEZ, DORIS C",
 		"first_name": "DORIS",
@@ -4299,7 +4299,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"misdemeanor": 3
+				"misdemeanor": 7
 			},
 			"awards": []
 		},
@@ -8160,7 +8160,7 @@
 		"shield_no": "4756",
 		"appt_date": "12/29/2020",
 		"recognition_count": 1,
-		"arrest_count": 209,
+		"arrest_count": 211,
 		"reports": {
 			"summary": {
 				"command": "115 PCT ROOSEVELT AVE TF",
@@ -10250,7 +10250,7 @@
 		"shield_no": "2985",
 		"appt_date": "7/13/2016",
 		"recognition_count": 27,
-		"arrest_count": 314,
+		"arrest_count": 315,
 		"reports": {
 			"summary": {
 				"command": "115TH DET SQUAD",
@@ -13175,9 +13175,9 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 200,
-				"misdemeanor": 361,
-				"other": 32,
+				"felony": 285,
+				"misdemeanor": 743,
+				"other": 33,
 				"violation": 1
 			},
 			"awards": [
@@ -19915,7 +19915,6 @@
 		"appt_date": "1/7/2015",
 		"recognition_count": 0,
 		"arrest_count": 41,
-		"command": "TRANSIT DISTRICT 20",
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 20",
@@ -19942,7 +19941,8 @@
 				"violation": 4
 			},
 			"awards": []
-		}
+		},
+		"command": "TRANSIT DISTRICT 20"
 	},
 	{
 		"taxid": 958146,
@@ -19976,7 +19976,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 58,
-				"misdemeanor": 305,
+				"misdemeanor": 306,
 				"violation": 27
 			},
 			"awards": [
@@ -20605,7 +20605,6 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 7,
-		"command": "018 PCT-MIDTOWN NO. PCT",
 		"reports": {
 			"summary": {
 				"command": "018 PCT-MIDTOWN NO. PCT",
@@ -20631,7 +20630,8 @@
 				"violation": 1
 			},
 			"awards": []
-		}
+		},
+		"command": "018 PCT-MIDTOWN NO. PCT"
 	},
 	{
 		"taxid": 957247,
@@ -21329,6 +21329,16 @@
 				{
 					"rank": "SGT DET SQUAD",
 					"date": "5/3/2025",
+					"shield_no": ""
+				},
+				{
+					"rank": "LIEUTENANT",
+					"date": "11/24/2026",
+					"shield_no": ""
+				},
+				{
+					"rank": "SGT DET SQUAD",
+					"date": "11/24/2026",
 					"shield_no": ""
 				}
 			],
@@ -22701,8 +22711,8 @@
 		"arrest_count": 27,
 		"reports": {
 			"summary": {
-				"command": "TRANSIT DISTRICT 2",
-				"assignment_date": "12/24/2025",
+				"command": "TRANSIT BORO MAN TASK FORCE",
+				"assignment_date": "11/18/2026",
 				"ethnicity": "BLACK",
 				"rank_desc": "SERGEANT",
 				"shield_no": "2294",
@@ -22734,7 +22744,7 @@
 				}
 			]
 		},
-		"command": "TRANSIT DISTRICT 2"
+		"command": "TRANSIT BORO MAN TASK FORCE"
 	},
 	{
 		"taxid": 965595,
@@ -24823,8 +24833,8 @@
 	},
 	{
 		"taxid": 970288,
-		"full_name": "VEERIA, VENESSIA",
-		"first_name": "VENESSIA",
+		"full_name": "VEERIA, VENESSA",
+		"first_name": "VENESSA",
 		"last_name": "VEERIA",
 		"middle_initial": "",
 		"rank": "POLICE OFFICER",
@@ -29057,7 +29067,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"misdemeanor": 3
+				"misdemeanor": 4
 			},
 			"awards": []
 		},
@@ -29492,7 +29502,6 @@
 		"appt_date": "7/6/2010",
 		"recognition_count": 0,
 		"arrest_count": 102,
-		"command": "043 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "043 PRECINCT",
@@ -29530,7 +29539,8 @@
 				"violation": 1
 			},
 			"awards": []
-		}
+		},
+		"command": "043 PRECINCT"
 	},
 	{
 		"taxid": 949765,
@@ -34607,7 +34617,6 @@
 		"appt_date": "7/8/2015",
 		"recognition_count": 0,
 		"arrest_count": 43,
-		"command": "HOUSING PSA 8",
 		"reports": {
 			"summary": {
 				"command": "HOUSING PSA 8",
@@ -34638,7 +34647,8 @@
 				"violation": 1
 			},
 			"awards": []
-		}
+		},
+		"command": "HOUSING PSA 8"
 	},
 	{
 		"taxid": 969415,
@@ -35657,7 +35667,7 @@
 		"shield_no": "23906",
 		"appt_date": "1/4/2017",
 		"recognition_count": 4,
-		"arrest_count": 210,
+		"arrest_count": 211,
 		"reports": {
 			"summary": {
 				"command": "HOUSING PSA 2",
@@ -45275,7 +45285,7 @@
 		"shield_no": "12036",
 		"appt_date": "12/29/2020",
 		"recognition_count": 0,
-		"arrest_count": 100,
+		"arrest_count": 101,
 		"reports": {
 			"summary": {
 				"command": "063 PRECINCT",
@@ -45541,7 +45551,7 @@
 		"shield_no": "3520",
 		"appt_date": "12/29/2020",
 		"recognition_count": 13,
-		"arrest_count": 201,
+		"arrest_count": 202,
 		"reports": {
 			"summary": {
 				"command": "MANHATTAN SOUTH GRAND LARCENY SQD",
@@ -48913,6 +48923,7 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 12,
+		"command": "046 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "046 PRECINCT",
@@ -48932,13 +48943,9 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {
-				"felony": 2,
-				"misdemeanor": 10
-			},
+			"arrests": {},
 			"awards": []
-		},
-		"command": "046 PRECINCT"
+		}
 	},
 	{
 		"taxid": 945405,
@@ -50042,7 +50049,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 11,
-				"misdemeanor": 24
+				"misdemeanor": 25
 			},
 			"awards": []
 		},

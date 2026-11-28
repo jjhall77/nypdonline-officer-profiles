@@ -1661,7 +1661,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 2,
+				"felony": 3,
 				"misdemeanor": 16
 			},
 			"awards": []
@@ -1954,7 +1954,7 @@
 		"shield_no": "11050",
 		"appt_date": "12/29/2020",
 		"recognition_count": 3,
-		"arrest_count": 91,
+		"arrest_count": 92,
 		"reports": {
 			"summary": {
 				"command": "123 PRECINCT",
@@ -2218,7 +2218,6 @@
 		"appt_date": "7/9/2014",
 		"recognition_count": 0,
 		"arrest_count": 179,
-		"command": "TRANSIT BORO MAN TASK FORCE",
 		"reports": {
 			"summary": {
 				"command": "TRANSIT BORO MAN TASK FORCE",
@@ -2244,7 +2243,8 @@
 				"violation": 16
 			},
 			"awards": []
-		}
+		},
+		"command": "TRANSIT BORO MAN TASK FORCE"
 	},
 	{
 		"taxid": 975204,
@@ -3155,8 +3155,8 @@
 		"first_name": "REBECCA",
 		"last_name": "TALAVERA",
 		"middle_initial": "A",
-		"rank": "POLICE OFFICER",
-		"shield_no": "12704",
+		"rank": "DETECTIVE 3RD GRADE",
+		"shield_no": "2406",
 		"appt_date": "1/6/2016",
 		"recognition_count": 1,
 		"arrest_count": 27,
@@ -3165,8 +3165,8 @@
 				"command": "DBXS EVIDENCE COLLECTION TEAM",
 				"assignment_date": "5/19/2026",
 				"ethnicity": "HISPANIC",
-				"rank_desc": "POLICE OFFICER",
-				"shield_no": "12704",
+				"rank_desc": "DETECTIVE 3RD GRADE",
+				"shield_no": "2406",
 				"appt_date": "1/6/2016"
 			},
 			"ranks": [
@@ -14660,7 +14660,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 2,
-				"misdemeanor": 2
+				"misdemeanor": 3
 			},
 			"awards": []
 		},
@@ -20040,6 +20040,7 @@
 		"appt_date": "12/29/2020",
 		"recognition_count": 0,
 		"arrest_count": 16,
+		"command": "073 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "073 PRECINCT",
@@ -20064,8 +20065,7 @@
 				"misdemeanor": 13
 			},
 			"awards": []
-		},
-		"command": "073 PRECINCT"
+		}
 	},
 	{
 		"taxid": 986161,
@@ -20748,7 +20748,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 1,
-				"misdemeanor": 2,
+				"misdemeanor": 3,
 				"violation": 1
 			},
 			"awards": []
@@ -23280,7 +23280,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 1,
-				"misdemeanor": 1
+				"misdemeanor": 3
 			},
 			"awards": []
 		},
@@ -23751,7 +23751,7 @@
 		"shield_no": "3935",
 		"appt_date": "7/9/2014",
 		"recognition_count": 2,
-		"arrest_count": 314,
+		"arrest_count": 315,
 		"reports": {
 			"summary": {
 				"command": "100TH DET SQUAD",
@@ -23778,7 +23778,7 @@
 			"discipline": [],
 			"arrests": {
 				"infraction": 1,
-				"felony": 169,
+				"felony": 170,
 				"misdemeanor": 141,
 				"violation": 3
 			},
@@ -27538,7 +27538,6 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 5,
-		"command": "088 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "088 PRECINCT",
@@ -27562,7 +27561,8 @@
 				"misdemeanor": 5
 			},
 			"awards": []
-		}
+		},
+		"command": "088 PRECINCT"
 	},
 	{
 		"taxid": 945466,
@@ -30088,7 +30088,7 @@
 		"shield_no": "14187",
 		"appt_date": "4/12/2017",
 		"recognition_count": 4,
-		"arrest_count": 309,
+		"arrest_count": 312,
 		"reports": {
 			"summary": {
 				"command": "106 DOMESTIC VIOLENCE SQUAD",
@@ -30110,7 +30110,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 131,
-				"misdemeanor": 178
+				"misdemeanor": 181
 			},
 			"awards": [
 				{
@@ -33426,7 +33426,7 @@
 		"shield_no": "383",
 		"appt_date": "12/29/2020",
 		"recognition_count": 3,
-		"arrest_count": 136,
+		"arrest_count": 138,
 		"reports": {
 			"summary": {
 				"command": "023 PRECINCT",
@@ -35973,7 +35973,7 @@
 		"shield_no": "24289",
 		"appt_date": "11/2/2020",
 		"recognition_count": 0,
-		"arrest_count": 9,
+		"arrest_count": 10,
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 3",
@@ -37251,7 +37251,7 @@
 		"shield_no": "4495",
 		"appt_date": "7/9/2014",
 		"recognition_count": 8,
-		"arrest_count": 230,
+		"arrest_count": 231,
 		"reports": {
 			"summary": {
 				"command": "079 DET SQUAD",
@@ -43132,7 +43132,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 1,
-				"misdemeanor": 5
+				"misdemeanor": 7
 			},
 			"awards": []
 		},
@@ -44506,6 +44506,11 @@
 					"rank": "POLICE OFFICER",
 					"date": "12/31/2009",
 					"shield_no": "18443"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "11/24/2026",
+					"shield_no": "2427"
 				}
 			],
 			"documents": [],
@@ -46916,7 +46921,7 @@
 		"shield_no": "16432",
 		"appt_date": "1/6/2016",
 		"recognition_count": 0,
-		"arrest_count": 56,
+		"arrest_count": 57,
 		"reports": {
 			"summary": {
 				"command": "PBQN CITI FIELD DETAIL",
@@ -47547,7 +47552,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 197,
+				"felony": 198,
 				"misdemeanor": 177,
 				"other": 2,
 				"violation": 14
@@ -51128,6 +51133,11 @@
 					"rank": "SERGEANT",
 					"date": "11/24/2015",
 					"shield_no": "2452"
+				},
+				{
+					"rank": "SGT DET SQUAD",
+					"date": "11/24/2026",
+					"shield_no": ""
 				}
 			],
 			"documents": [],
@@ -56323,7 +56333,7 @@
 		"shield_no": "7835",
 		"appt_date": "7/3/2024",
 		"recognition_count": 0,
-		"arrest_count": 20,
+		"arrest_count": 21,
 		"command": "007 PRECINCT",
 		"reports": {
 			"summary": {
@@ -56388,7 +56398,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 82,
+				"felony": 84,
 				"misdemeanor": 71,
 				"violation": 2
 			},
@@ -58018,16 +58028,54 @@
 		"command": "042 PCT FIELD TRAINING UNIT"
 	},
 	{
-		"taxid": 955592,
-		"full_name": "TRIUNFEL, KATHERINE S",
-		"first_name": "KATHERINE",
+		"taxid": 979663,
+		"full_name": "TRIUNFEL, LUIS M",
+		"first_name": "LUIS",
 		"last_name": "TRIUNFEL",
+		"middle_initial": "M",
+		"rank": "POLICE OFFICER",
+		"shield_no": "16721",
+		"appt_date": "5/8/2024",
+		"recognition_count": 0,
+		"arrest_count": 27,
+		"reports": {
+			"summary": {
+				"command": "EXTENDED LEAVE SERVICES GROUP",
+				"assignment_date": "10/14/2026",
+				"ethnicity": "HISPANIC",
+				"rank_desc": "POLICE OFFICER",
+				"shield_no": "16721",
+				"appt_date": "5/8/2024"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "5/8/2024",
+					"shield_no": "16721"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 8,
+				"misdemeanor": 19
+			},
+			"awards": []
+		},
+		"command": "EXTENDED LEAVE SERVICES GROUP"
+	},
+	{
+		"taxid": 955592,
+		"full_name": "TRIUNFELRODRIGUEZ, KATHERINE S",
+		"first_name": "KATHERINE",
+		"last_name": "TRIUNFELRODRIGUEZ",
 		"middle_initial": "S",
 		"rank": "POLICE OFFICER",
 		"shield_no": "31979",
 		"appt_date": "7/9/2013",
 		"recognition_count": 3,
-		"arrest_count": 282,
+		"arrest_count": 283,
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 4",
@@ -58068,44 +58116,6 @@
 			]
 		},
 		"command": "TRANSIT DISTRICT 4"
-	},
-	{
-		"taxid": 979663,
-		"full_name": "TRIUNFEL, LUIS M",
-		"first_name": "LUIS",
-		"last_name": "TRIUNFEL",
-		"middle_initial": "M",
-		"rank": "POLICE OFFICER",
-		"shield_no": "16721",
-		"appt_date": "5/8/2024",
-		"recognition_count": 0,
-		"arrest_count": 27,
-		"reports": {
-			"summary": {
-				"command": "EXTENDED LEAVE SERVICES GROUP",
-				"assignment_date": "10/14/2026",
-				"ethnicity": "HISPANIC",
-				"rank_desc": "POLICE OFFICER",
-				"shield_no": "16721",
-				"appt_date": "5/8/2024"
-			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "5/8/2024",
-					"shield_no": "16721"
-				}
-			],
-			"documents": [],
-			"disciplineHistory": [],
-			"discipline": [],
-			"arrests": {
-				"felony": 8,
-				"misdemeanor": 19
-			},
-			"awards": []
-		},
-		"command": "EXTENDED LEAVE SERVICES GROUP"
 	},
 	{
 		"taxid": 927608,
@@ -61377,7 +61387,7 @@
 		"rank": "POLICE OFFICER",
 		"shield_no": "24290",
 		"appt_date": "11/2/2020",
-		"recognition_count": 0,
+		"recognition_count": 1,
 		"arrest_count": 32,
 		"reports": {
 			"summary": {
@@ -63185,7 +63195,7 @@
 		"shield_no": "7420",
 		"appt_date": "7/11/2012",
 		"recognition_count": 12,
-		"arrest_count": 238,
+		"arrest_count": 239,
 		"reports": {
 			"summary": {
 				"command": "BROOKLYN ADULT SEX CRIMES SQUAD",
@@ -63385,7 +63395,7 @@
 		"shield_no": "4286",
 		"appt_date": "4/6/2016",
 		"recognition_count": 2,
-		"arrest_count": 90,
+		"arrest_count": 91,
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 1",
@@ -65411,7 +65421,7 @@
 		"shield_no": "20732",
 		"appt_date": "1/4/2017",
 		"recognition_count": 3,
-		"arrest_count": 225,
+		"arrest_count": 228,
 		"reports": {
 			"summary": {
 				"command": "063 PRECINCT",
@@ -66041,7 +66051,7 @@
 		"shield_no": "24739",
 		"appt_date": "11/2/2020",
 		"recognition_count": 1,
-		"arrest_count": 249,
+		"arrest_count": 250,
 		"reports": {
 			"summary": {
 				"command": "088 DET SQUAD",

@@ -78,7 +78,6 @@
 		"appt_date": "12/29/2020",
 		"recognition_count": 0,
 		"arrest_count": 30,
-		"command": "094 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "094 PRECINCT",
@@ -103,7 +102,8 @@
 				"misdemeanor": 24
 			},
 			"awards": []
-		}
+		},
+		"command": "094 PRECINCT"
 	},
 	{
 		"taxid": 980280,
@@ -4062,7 +4062,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 4,
-				"misdemeanor": 2
+				"misdemeanor": 3
 			},
 			"awards": []
 		},
@@ -4445,7 +4445,6 @@
 		"appt_date": "1/7/2015",
 		"recognition_count": 15,
 		"arrest_count": 111,
-		"command": "WARRANT SECTION",
 		"reports": {
 			"summary": {
 				"command": "WARRANT SECTION",
@@ -4539,7 +4538,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "WARRANT SECTION"
 	},
 	{
 		"taxid": 987051,
@@ -5912,8 +5912,8 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 1,
-				"misdemeanor": 11
+				"felony": 2,
+				"misdemeanor": 13
 			},
 			"awards": []
 		},
@@ -5930,7 +5930,6 @@
 		"appt_date": "7/11/2012",
 		"recognition_count": 0,
 		"arrest_count": 49,
-		"command": "SPECIAL INVESTIGATIONS UNIT",
 		"reports": {
 			"summary": {
 				"command": "SPECIAL INVESTIGATIONS UNIT",
@@ -5961,7 +5960,8 @@
 				"violation": 6
 			},
 			"awards": []
-		}
+		},
+		"command": "SPECIAL INVESTIGATIONS UNIT"
 	},
 	{
 		"taxid": 956345,
@@ -9274,7 +9274,7 @@
 		"shield_no": "617",
 		"appt_date": "4/6/2016",
 		"recognition_count": 4,
-		"arrest_count": 107,
+		"arrest_count": 109,
 		"reports": {
 			"summary": {
 				"command": "052 PRECINCT",
@@ -9434,7 +9434,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 5,
+				"felony": 7,
 				"misdemeanor": 9
 			},
 			"awards": []
@@ -13492,7 +13492,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"misdemeanor": 2
+				"misdemeanor": 4
 			},
 			"awards": []
 		},
