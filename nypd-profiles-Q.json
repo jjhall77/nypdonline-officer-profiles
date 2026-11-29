@@ -376,7 +376,6 @@
 		"appt_date": "4/24/2024",
 		"recognition_count": 0,
 		"arrest_count": 26,
-		"command": "005 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "005 PRECINCT",
@@ -401,7 +400,8 @@
 				"misdemeanor": 23
 			},
 			"awards": []
-		}
+		},
+		"command": "005 PRECINCT"
 	},
 	{
 		"taxid": 948265,
@@ -568,7 +568,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 14,
+				"felony": 16,
 				"misdemeanor": 21
 			},
 			"awards": []
@@ -2113,7 +2113,7 @@
 		"shield_no": "8956",
 		"appt_date": "12/29/2020",
 		"recognition_count": 0,
-		"arrest_count": 84,
+		"arrest_count": 86,
 		"reports": {
 			"summary": {
 				"command": "046 PRECINCT",
@@ -3206,7 +3206,7 @@
 		"shield_no": "11647",
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
-		"arrest_count": 18,
+		"arrest_count": 19,
 		"reports": {
 			"summary": {
 				"command": "041 PRECINCT",
@@ -3227,7 +3227,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 5,
+				"felony": 6,
 				"misdemeanor": 13
 			},
 			"awards": []
@@ -3635,7 +3635,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 22,
+				"felony": 23,
 				"misdemeanor": 86,
 				"violation": 1
 			},

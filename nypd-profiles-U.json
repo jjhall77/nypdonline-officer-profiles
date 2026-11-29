@@ -348,7 +348,6 @@
 		"appt_date": "8/20/2025",
 		"recognition_count": 0,
 		"arrest_count": 10,
-		"command": "046 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "046 PRECINCT",
@@ -378,7 +377,8 @@
 				"misdemeanor": 8
 			},
 			"awards": []
-		}
+		},
+		"command": "046 PRECINCT"
 	},
 	{
 		"taxid": 985169,
@@ -803,9 +803,9 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 4,
-				"misdemeanor": 10,
-				"violation": 2
+				"felony": 2,
+				"misdemeanor": 5,
+				"violation": 1
 			},
 			"awards": []
 		},
@@ -1349,7 +1349,7 @@
 		"shield_no": "26724",
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
-		"arrest_count": 11,
+		"arrest_count": 13,
 		"reports": {
 			"summary": {
 				"command": "067 PRECINCT",
@@ -1371,8 +1371,8 @@
 			"discipline": [],
 			"arrests": {
 				"infraction": 1,
-				"felony": 1,
-				"misdemeanor": 9
+				"felony": 2,
+				"misdemeanor": 10
 			},
 			"awards": []
 		},
@@ -2399,7 +2399,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"misdemeanor": 6
+				"misdemeanor": 3
 			},
 			"awards": []
 		},
@@ -2630,7 +2630,7 @@
 			"discipline": [],
 			"arrests": {
 				"infraction": 1,
-				"felony": 1,
+				"felony": 2,
 				"misdemeanor": 11
 			},
 			"awards": []
@@ -3402,6 +3402,7 @@
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
 		"arrest_count": 5,
+		"command": "TRANSIT DISTRICT 33",
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 33",
@@ -3422,11 +3423,10 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"misdemeanor": 5
+				"misdemeanor": 6
 			},
 			"awards": []
-		},
-		"command": "TRANSIT DISTRICT 33"
+		}
 	},
 	{
 		"taxid": 959321,
@@ -5193,7 +5193,7 @@
 		"shield_no": "5692",
 		"appt_date": "12/17/2025",
 		"recognition_count": 0,
-		"arrest_count": 4,
+		"arrest_count": 6,
 		"reports": {
 			"summary": {
 				"command": "046 PCT FIELD TRAINING UNIT",
@@ -6609,8 +6609,8 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 96,
-				"misdemeanor": 186,
+				"felony": 98,
+				"misdemeanor": 187,
 				"violation": 1
 			},
 			"awards": [
@@ -8646,7 +8646,7 @@
 		"shield_no": "6185",
 		"appt_date": "1/11/2010",
 		"recognition_count": 39,
-		"arrest_count": 527,
+		"arrest_count": 529,
 		"reports": {
 			"summary": {
 				"command": "PBMS COMMUNITY RESPONSE TEAM",

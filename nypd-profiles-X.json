@@ -620,7 +620,6 @@
 		"appt_date": "8/20/2025",
 		"recognition_count": 0,
 		"arrest_count": 8,
-		"command": "PSA 9 FIELD TRAINING UNIT",
 		"reports": {
 			"summary": {
 				"command": "PSA 9 FIELD TRAINING UNIT",
@@ -641,10 +640,11 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"misdemeanor": 8
+				"misdemeanor": 9
 			},
 			"awards": []
-		}
+		},
+		"command": "PSA 9 FIELD TRAINING UNIT"
 	},
 	{
 		"taxid": 974661,
@@ -900,7 +900,7 @@
 		"shield_no": "6746",
 		"appt_date": "12/17/2025",
 		"recognition_count": 0,
-		"arrest_count": 6,
+		"arrest_count": 7,
 		"reports": {
 			"summary": {
 				"command": "075 PCT FIELD TRAINING UNIT",
@@ -1307,7 +1307,6 @@
 		"appt_date": "8/20/2025",
 		"recognition_count": 0,
 		"arrest_count": 6,
-		"command": "001 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "001 PRECINCT",
@@ -1332,7 +1331,8 @@
 				"misdemeanor": 3
 			},
 			"awards": []
-		}
+		},
+		"command": "001 PRECINCT"
 	},
 	{
 		"taxid": 935995,
