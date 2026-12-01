@@ -859,7 +859,6 @@
 		"appt_date": "1/17/2023",
 		"recognition_count": 0,
 		"arrest_count": 12,
-		"command": "TRANSIT DISTRICT 20",
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 20",
@@ -880,12 +879,13 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 1,
+				"felony": 2,
 				"misdemeanor": 8,
 				"violation": 3
 			},
 			"awards": []
-		}
+		},
+		"command": "TRANSIT DISTRICT 20"
 	},
 	{
 		"taxid": 985032,
@@ -1271,7 +1271,7 @@
 		"shield_no": "25388",
 		"appt_date": "7/19/2023",
 		"recognition_count": 0,
-		"arrest_count": 27,
+		"arrest_count": 30,
 		"reports": {
 			"summary": {
 				"command": "067 PRECINCT",
@@ -1293,8 +1293,8 @@
 			"discipline": [],
 			"arrests": {
 				"infraction": 1,
-				"felony": 8,
-				"misdemeanor": 18
+				"felony": 10,
+				"misdemeanor": 19
 			},
 			"awards": []
 		},
@@ -2723,6 +2723,7 @@
 		"appt_date": "7/19/2023",
 		"recognition_count": 0,
 		"arrest_count": 29,
+		"command": "014 PCT-MIDTOWN SO. PCT",
 		"reports": {
 			"summary": {
 				"command": "014 PCT-MIDTOWN SO. PCT",
@@ -2747,8 +2748,7 @@
 				"misdemeanor": 23
 			},
 			"awards": []
-		},
-		"command": "014 PCT-MIDTOWN SO. PCT"
+		}
 	},
 	{
 		"taxid": 978264,
@@ -5488,7 +5488,6 @@
 		"appt_date": "1/10/2018",
 		"recognition_count": 0,
 		"arrest_count": 12,
-		"command": "TRANSIT DISTRICT 20",
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 20",
@@ -5514,7 +5513,8 @@
 				"violation": 3
 			},
 			"awards": []
-		}
+		},
+		"command": "TRANSIT DISTRICT 20"
 	},
 	{
 		"taxid": 979557,
@@ -5704,7 +5704,7 @@
 		"shield_no": "20015",
 		"appt_date": "7/5/2023",
 		"recognition_count": 0,
-		"arrest_count": 108,
+		"arrest_count": 109,
 		"reports": {
 			"summary": {
 				"command": "046 PRECINCT",
@@ -5725,7 +5725,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 45,
+				"felony": 46,
 				"misdemeanor": 63
 			},
 			"awards": []
@@ -6424,8 +6424,8 @@
 		"first_name": "JULISSA",
 		"last_name": "URENAVALERIO",
 		"middle_initial": "",
-		"rank": "POLICE OFFICER",
-		"shield_no": "19080",
+		"rank": "DETECTIVE 3RD GRADE",
+		"shield_no": "2586",
 		"appt_date": "7/1/2019",
 		"recognition_count": 3,
 		"arrest_count": 21,
@@ -6434,8 +6434,8 @@
 				"command": "DBMS EVIDENCE COLLECTION TEAM",
 				"assignment_date": "8/15/2025",
 				"ethnicity": "HISPANIC",
-				"rank_desc": "POLICE OFFICER",
-				"shield_no": "19080",
+				"rank_desc": "DETECTIVE 3RD GRADE",
+				"shield_no": "2586",
 				"appt_date": "7/1/2019"
 			},
 			"ranks": [
@@ -6443,6 +6443,11 @@
 					"rank": "POLICE OFFICER",
 					"date": "7/1/2019",
 					"shield_no": "19080"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "11/24/2026",
+					"shield_no": "2586"
 				}
 			],
 			"documents": [],

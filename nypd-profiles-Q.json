@@ -376,7 +376,6 @@
 		"appt_date": "4/24/2024",
 		"recognition_count": 0,
 		"arrest_count": 26,
-		"command": "005 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "005 PRECINCT",
@@ -401,7 +400,8 @@
 				"misdemeanor": 23
 			},
 			"awards": []
-		}
+		},
+		"command": "005 PRECINCT"
 	},
 	{
 		"taxid": 948265,
@@ -2190,7 +2190,7 @@
 		"shield_no": "701",
 		"appt_date": "7/13/2022",
 		"recognition_count": 0,
-		"arrest_count": 80,
+		"arrest_count": 81,
 		"reports": {
 			"summary": {
 				"command": "050 PRECINCT",
@@ -2216,7 +2216,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 27,
+				"felony": 28,
 				"misdemeanor": 51,
 				"violation": 2
 			},
@@ -3668,7 +3668,7 @@
 		"shield_no": "4964",
 		"appt_date": "10/25/2023",
 		"recognition_count": 0,
-		"arrest_count": 29,
+		"arrest_count": 31,
 		"reports": {
 			"summary": {
 				"command": "040 PRECINCT",
@@ -3690,7 +3690,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 12,
-				"misdemeanor": 16,
+				"misdemeanor": 18,
 				"violation": 1
 			},
 			"awards": []
@@ -5404,7 +5404,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 36,
+				"felony": 37,
 				"misdemeanor": 46,
 				"violation": 3
 			},
@@ -6017,6 +6017,7 @@
 		"appt_date": "7/6/2010",
 		"recognition_count": 0,
 		"arrest_count": 90,
+		"command": "WORLD TRADE CENTER COMMAND",
 		"reports": {
 			"summary": {
 				"command": "WORLD TRADE CENTER COMMAND",
@@ -6042,8 +6043,7 @@
 				"violation": 10
 			},
 			"awards": []
-		},
-		"command": "WORLD TRADE CENTER COMMAND"
+		}
 	},
 	{
 		"taxid": 979423,
