@@ -644,6 +644,7 @@
 		"appt_date": "9/30/2026",
 		"recognition_count": 0,
 		"arrest_count": 0,
+		"command": "RTS RECRUITS",
 		"reports": {
 			"summary": {
 				"command": "RTS RECRUITS",
@@ -659,8 +660,7 @@
 			"discipline": [],
 			"arrests": {},
 			"awards": []
-		},
-		"command": "RTS RECRUITS"
+		}
 	},
 	{
 		"taxid": 951453,
@@ -1032,7 +1032,6 @@
 		"appt_date": "1/8/2014",
 		"recognition_count": 0,
 		"arrest_count": 11,
-		"command": "052 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "052 PRECINCT",
@@ -1063,7 +1062,8 @@
 				"violation": 2
 			},
 			"awards": []
-		}
+		},
+		"command": "052 PRECINCT"
 	},
 	{
 		"taxid": 935998,
@@ -1234,7 +1234,6 @@
 		"appt_date": "7/14/2009",
 		"recognition_count": 5,
 		"arrest_count": 151,
-		"command": "INFO TECHNOLOGY SERVICES DIV",
 		"reports": {
 			"summary": {
 				"command": "INFO TECHNOLOGY SERVICES DIV",
@@ -1245,6 +1244,16 @@
 				"appt_date": "7/14/2009"
 			},
 			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "7/14/2009",
+					"shield_no": "26079"
+				},
+				{
+					"rank": "SERGEANT",
+					"date": "9/30/2016",
+					"shield_no": "1839"
+				},
 				{
 					"rank": "LIEUTENANT",
 					"date": "12/21/2021",
@@ -1287,7 +1296,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "INFO TECHNOLOGY SERVICES DIV"
 	},
 	{
 		"taxid": 967729,
@@ -1722,6 +1732,7 @@
 		"appt_date": "7/3/2024",
 		"recognition_count": 0,
 		"arrest_count": 15,
+		"command": "023 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "023 PRECINCT",
@@ -1746,8 +1757,7 @@
 				"misdemeanor": 10
 			},
 			"awards": []
-		},
-		"command": "023 PRECINCT"
+		}
 	},
 	{
 		"taxid": 973859,
@@ -6023,7 +6033,7 @@
 		"shield_no": "20500",
 		"appt_date": "12/29/2021",
 		"recognition_count": 7,
-		"arrest_count": 169,
+		"arrest_count": 170,
 		"command": "062 PRECINCT",
 		"reports": {
 			"summary": {
@@ -6167,6 +6177,7 @@
 		"appt_date": "7/7/2021",
 		"recognition_count": 9,
 		"arrest_count": 280,
+		"command": "EMERGENCY SERVICE UNIT",
 		"reports": {
 			"summary": {
 				"command": "EMERGENCY SERVICE UNIT",
@@ -6229,8 +6240,7 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		},
-		"command": "EMERGENCY SERVICE UNIT"
+		}
 	},
 	{
 		"taxid": 947621,
@@ -7630,7 +7640,7 @@
 		"shield_no": "19584",
 		"appt_date": "10/30/2024",
 		"recognition_count": 0,
-		"arrest_count": 17,
+		"arrest_count": 19,
 		"command": "066 PRECINCT",
 		"reports": {
 			"summary": {
@@ -8108,7 +8118,7 @@
 			"discipline": [],
 			"arrests": {
 				"infraction": 1,
-				"felony": 191,
+				"felony": 192,
 				"misdemeanor": 241,
 				"violation": 29
 			},
@@ -8539,6 +8549,7 @@
 		"appt_date": "7/9/2007",
 		"recognition_count": 2,
 		"arrest_count": 133,
+		"command": "090 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "090 PRECINCT",
@@ -8574,8 +8585,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "090 PRECINCT"
+		}
 	},
 	{
 		"taxid": 921870,
@@ -9667,6 +9677,7 @@
 		"appt_date": "10/30/2024",
 		"recognition_count": 0,
 		"arrest_count": 26,
+		"command": "TRANSIT DISTRICT 20",
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 20",
@@ -9692,8 +9703,7 @@
 				"violation": 11
 			},
 			"awards": []
-		},
-		"command": "TRANSIT DISTRICT 20"
+		}
 	},
 	{
 		"taxid": 955684,
