@@ -146,7 +146,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 49,
-				"misdemeanor": 86
+				"misdemeanor": 90
 			},
 			"awards": []
 		},
@@ -2831,6 +2831,7 @@
 		"appt_date": "1/20/2004",
 		"recognition_count": 50,
 		"arrest_count": 111,
+		"command": "CT OPERATIONAL SUPPORT SECTION",
 		"reports": {
 			"summary": {
 				"command": "CT OPERATIONAL SUPPORT SECTION",
@@ -3095,8 +3096,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "CT OPERATIONAL SUPPORT SECTION"
+		}
 	},
 	{
 		"taxid": 972187,
@@ -4309,7 +4309,7 @@
 		"shield_no": "21203",
 		"appt_date": "12/29/2021",
 		"recognition_count": 1,
-		"arrest_count": 91,
+		"arrest_count": 92,
 		"reports": {
 			"summary": {
 				"command": "018 PCT-MIDTOWN NO. PCT",
@@ -5159,7 +5159,6 @@
 		"appt_date": "7/8/2008",
 		"recognition_count": 3,
 		"arrest_count": 220,
-		"command": "QUEENS CHILD ABUSE SQUAD",
 		"reports": {
 			"summary": {
 				"command": "QUEENS CHILD ABUSE SQUAD",
@@ -5169,7 +5168,18 @@
 				"shield_no": "252",
 				"appt_date": "7/8/2008"
 			},
-			"ranks": [],
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "7/8/2008",
+					"shield_no": "22710"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "6/24/2022",
+					"shield_no": "252"
+				}
+			],
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
@@ -5192,7 +5202,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "QUEENS CHILD ABUSE SQUAD"
 	},
 	{
 		"taxid": 981748,
@@ -7051,6 +7062,7 @@
 		"appt_date": "4/28/2021",
 		"recognition_count": 1,
 		"arrest_count": 107,
+		"command": "032 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "032 PRECINCT",
@@ -7080,8 +7092,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "032 PRECINCT"
+		}
 	},
 	{
 		"taxid": 983694,
