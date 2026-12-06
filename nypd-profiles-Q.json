@@ -124,7 +124,7 @@
 		"shield_no": "12666",
 		"appt_date": "11/2/2020",
 		"recognition_count": 0,
-		"arrest_count": 135,
+		"arrest_count": 139,
 		"reports": {
 			"summary": {
 				"command": "014 PCT-MIDTOWN SO. PCT",
@@ -338,7 +338,7 @@
 		"shield_no": "6895",
 		"appt_date": "12/17/2025",
 		"recognition_count": 0,
-		"arrest_count": 3,
+		"arrest_count": 4,
 		"reports": {
 			"summary": {
 				"command": "032 PCT FIELD TRAINING UNIT",
@@ -359,7 +359,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"misdemeanor": 3
+				"misdemeanor": 4
 			},
 			"awards": []
 		},
@@ -586,7 +586,6 @@
 		"appt_date": "7/14/2009",
 		"recognition_count": 3,
 		"arrest_count": 87,
-		"command": "116 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "116 PRECINCT",
@@ -635,7 +634,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "116 PRECINCT"
 	},
 	{
 		"taxid": 958649,
@@ -1000,7 +1000,6 @@
 		"appt_date": "7/7/2021",
 		"recognition_count": 0,
 		"arrest_count": 61,
-		"command": "103 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "103 PRECINCT",
@@ -1025,7 +1024,8 @@
 				"misdemeanor": 40
 			},
 			"awards": []
-		}
+		},
+		"command": "103 PRECINCT"
 	},
 	{
 		"taxid": 953280,
@@ -2123,13 +2123,7 @@
 				"shield_no": "8956",
 				"appt_date": "12/29/2020"
 			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "12/29/2020",
-					"shield_no": "8956"
-				}
-			],
+			"ranks": [],
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
@@ -2325,7 +2319,6 @@
 		"appt_date": "1/10/2005",
 		"recognition_count": 2,
 		"arrest_count": 110,
-		"command": "024 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "024 PRECINCT",
@@ -2360,7 +2353,8 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "024 PRECINCT"
 	},
 	{
 		"taxid": 946138,
@@ -2831,7 +2825,6 @@
 		"appt_date": "1/20/2004",
 		"recognition_count": 50,
 		"arrest_count": 111,
-		"command": "CT OPERATIONAL SUPPORT SECTION",
 		"reports": {
 			"summary": {
 				"command": "CT OPERATIONAL SUPPORT SECTION",
@@ -3096,7 +3089,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "CT OPERATIONAL SUPPORT SECTION"
 	},
 	{
 		"taxid": 972187,
@@ -6017,7 +6011,6 @@
 		"appt_date": "7/6/2010",
 		"recognition_count": 0,
 		"arrest_count": 90,
-		"command": "WORLD TRADE CENTER COMMAND",
 		"reports": {
 			"summary": {
 				"command": "WORLD TRADE CENTER COMMAND",
@@ -6043,7 +6036,8 @@
 				"violation": 10
 			},
 			"awards": []
-		}
+		},
+		"command": "WORLD TRADE CENTER COMMAND"
 	},
 	{
 		"taxid": 979423,
@@ -6197,8 +6191,8 @@
 		"rank": "POLICE OFFICER",
 		"shield_no": "6123",
 		"appt_date": "7/8/2015",
-		"recognition_count": 10,
-		"arrest_count": 110,
+		"recognition_count": 0,
+		"arrest_count": 0,
 		"reports": {
 			"summary": {
 				"command": "105 PRECINCT",
@@ -6220,7 +6214,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 34,
-				"misdemeanor": 75,
+				"misdemeanor": 76,
 				"violation": 1
 			},
 			"awards": [
@@ -6279,7 +6273,6 @@
 		"appt_date": "10/30/2024",
 		"recognition_count": 0,
 		"arrest_count": 2,
-		"command": "EXTENDED LEAVE SERVICES GROUP",
 		"reports": {
 			"summary": {
 				"command": "EXTENDED LEAVE SERVICES GROUP",
@@ -6304,7 +6297,8 @@
 				"misdemeanor": 1
 			},
 			"awards": []
-		}
+		},
+		"command": "EXTENDED LEAVE SERVICES GROUP"
 	},
 	{
 		"taxid": 982585,
@@ -8210,7 +8204,6 @@
 		"appt_date": "4/25/2018",
 		"recognition_count": 13,
 		"arrest_count": 97,
-		"command": "077 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "077 PRECINCT",
@@ -8289,7 +8282,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "077 PRECINCT"
 	},
 	{
 		"taxid": 983695,
@@ -8340,7 +8334,6 @@
 		"appt_date": "1/3/2024",
 		"recognition_count": 0,
 		"arrest_count": 18,
-		"command": "069 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "069 PRECINCT",
@@ -8365,7 +8358,8 @@
 				"misdemeanor": 11
 			},
 			"awards": []
-		}
+		},
+		"command": "069 PRECINCT"
 	},
 	{
 		"taxid": 968724,
