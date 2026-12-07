@@ -1230,7 +1230,6 @@
 		"appt_date": "5/14/2025",
 		"recognition_count": 0,
 		"arrest_count": 25,
-		"command": "061 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "061 PRECINCT",
@@ -1255,7 +1254,8 @@
 				"misdemeanor": 21
 			},
 			"awards": []
-		}
+		},
+		"command": "061 PRECINCT"
 	},
 	{
 		"taxid": 959395,
@@ -6037,7 +6037,6 @@
 		"appt_date": "10/25/2023",
 		"recognition_count": 0,
 		"arrest_count": 9,
-		"command": "TRANSIT DISTRICT 4",
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 4",
@@ -6062,7 +6061,8 @@
 				"misdemeanor": 6
 			},
 			"awards": []
-		}
+		},
+		"command": "TRANSIT DISTRICT 4"
 	},
 	{
 		"taxid": 973039,
@@ -10749,6 +10749,7 @@
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
 		"arrest_count": 55,
+		"command": "075 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "075 PRECINCT",
@@ -10773,8 +10774,7 @@
 				"misdemeanor": 38
 			},
 			"awards": []
-		},
-		"command": "075 PRECINCT"
+		}
 	},
 	{
 		"taxid": 979612,

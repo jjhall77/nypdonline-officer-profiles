@@ -6954,7 +6954,7 @@
 			"discipline": [],
 			"arrests": {
 				"infraction": 2,
-				"felony": 283,
+				"felony": 284,
 				"misdemeanor": 141,
 				"violation": 7
 			},
@@ -7531,7 +7531,6 @@
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
 		"arrest_count": 15,
-		"command": "113 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "113 PRECINCT",
@@ -7556,7 +7555,8 @@
 				"misdemeanor": 13
 			},
 			"awards": []
-		}
+		},
+		"command": "113 PRECINCT"
 	},
 	{
 		"taxid": 973183,
@@ -8122,7 +8122,6 @@
 		"appt_date": "1/8/2014",
 		"recognition_count": 6,
 		"arrest_count": 115,
-		"command": "025 DET SQUAD",
 		"reports": {
 			"summary": {
 				"command": "025 DET SQUAD",
@@ -8184,7 +8183,8 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "025 DET SQUAD"
 	},
 	{
 		"taxid": 951417,
@@ -15639,7 +15639,6 @@
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
 		"arrest_count": 14,
-		"command": "EXTENDED LEAVE SERVICES GROUP",
 		"reports": {
 			"summary": {
 				"command": "EXTENDED LEAVE SERVICES GROUP",
@@ -15664,7 +15663,8 @@
 				"misdemeanor": 13
 			},
 			"awards": []
-		}
+		},
+		"command": "EXTENDED LEAVE SERVICES GROUP"
 	},
 	{
 		"taxid": 985072,
@@ -16915,7 +16915,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 127,
+				"felony": 128,
 				"misdemeanor": 87,
 				"violation": 5
 			},
@@ -24563,6 +24563,7 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 14,
+		"command": "070 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "070 PRECINCT",
@@ -24587,8 +24588,7 @@
 				"misdemeanor": 12
 			},
 			"awards": []
-		},
-		"command": "070 PRECINCT"
+		}
 	},
 	{
 		"taxid": 957500,
@@ -24686,7 +24686,6 @@
 		"appt_date": "1/10/2018",
 		"recognition_count": 0,
 		"arrest_count": 40,
-		"command": "OPERATIONS UNIT",
 		"reports": {
 			"summary": {
 				"command": "OPERATIONS UNIT",
@@ -24711,7 +24710,8 @@
 				"misdemeanor": 26
 			},
 			"awards": []
-		}
+		},
+		"command": "OPERATIONS UNIT"
 	},
 	{
 		"taxid": 947606,
@@ -24962,7 +24962,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 95,
-				"misdemeanor": 96,
+				"misdemeanor": 97,
 				"violation": 3
 			},
 			"awards": [
@@ -36701,7 +36701,6 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 22,
-		"command": "073 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "073 PRECINCT",
@@ -36726,7 +36725,8 @@
 				"misdemeanor": 11
 			},
 			"awards": []
-		}
+		},
+		"command": "073 PRECINCT"
 	},
 	{
 		"taxid": 932072,
@@ -44015,6 +44015,7 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 22,
+		"command": "TRANSIT DISTRICT 32",
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 32",
@@ -44040,8 +44041,7 @@
 				"violation": 8
 			},
 			"awards": []
-		},
-		"command": "TRANSIT DISTRICT 32"
+		}
 	},
 	{
 		"taxid": 980973,
@@ -54399,6 +54399,7 @@
 		"appt_date": "5/14/2025",
 		"recognition_count": 0,
 		"arrest_count": 16,
+		"command": "049 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "049 PRECINCT",
@@ -54423,8 +54424,7 @@
 				"misdemeanor": 12
 			},
 			"awards": []
-		},
-		"command": "049 PRECINCT"
+		}
 	},
 	{
 		"taxid": 987810,

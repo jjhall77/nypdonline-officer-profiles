@@ -179,7 +179,6 @@
 		"appt_date": "7/6/2010",
 		"recognition_count": 21,
 		"arrest_count": 116,
-		"command": "046 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "046 PRECINCT",
@@ -343,7 +342,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "046 PRECINCT"
 	},
 	{
 		"taxid": 958539,
@@ -2045,7 +2045,6 @@
 		"appt_date": "1/9/2013",
 		"recognition_count": 64,
 		"arrest_count": 79,
-		"command": "PATROL SERVICES BUREAU",
 		"reports": {
 			"summary": {
 				"command": "PATROL SERVICES BUREAU",
@@ -2371,7 +2370,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "PATROL SERVICES BUREAU"
 	},
 	{
 		"taxid": 958541,
@@ -5081,7 +5081,6 @@
 		"appt_date": "7/11/2005",
 		"recognition_count": 78,
 		"arrest_count": 104,
-		"command": "CRIME SCENE UNIT",
 		"reports": {
 			"summary": {
 				"command": "CRIME SCENE UNIT",
@@ -5463,7 +5462,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "CRIME SCENE UNIT"
 	},
 	{
 		"taxid": 951604,
@@ -7551,7 +7551,6 @@
 		"appt_date": "9/29/2000",
 		"recognition_count": 11,
 		"arrest_count": 554,
-		"command": "BROOKLYN NORTH OPER NIGHT WATCH",
 		"reports": {
 			"summary": {
 				"command": "BROOKLYN NORTH OPER NIGHT WATCH",
@@ -7685,7 +7684,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "BROOKLYN NORTH OPER NIGHT WATCH"
 	},
 	{
 		"taxid": 941007,
@@ -10174,7 +10174,6 @@
 		"appt_date": "1/8/2014",
 		"recognition_count": 20,
 		"arrest_count": 148,
-		"command": "079 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "079 PRECINCT",
@@ -10304,7 +10303,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "079 PRECINCT"
 	},
 	{
 		"taxid": 984278,
@@ -15499,7 +15499,6 @@
 		"appt_date": "7/1/2004",
 		"recognition_count": 2,
 		"arrest_count": 125,
-		"command": "UNIFORMED OPERATIONS UNIT",
 		"reports": {
 			"summary": {
 				"command": "UNIFORMED OPERATIONS UNIT",
@@ -15562,7 +15561,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "UNIFORMED OPERATIONS UNIT"
 	},
 	{
 		"taxid": 967053,
@@ -21763,7 +21763,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 44,
+				"felony": 47,
 				"misdemeanor": 71,
 				"violation": 2
 			},
@@ -31208,6 +31208,7 @@
 		"appt_date": "2/12/2025",
 		"recognition_count": 0,
 		"arrest_count": 15,
+		"command": "079 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "079 PRECINCT",
@@ -31233,8 +31234,7 @@
 				"violation": 1
 			},
 			"awards": []
-		},
-		"command": "079 PRECINCT"
+		}
 	},
 	{
 		"taxid": 971922,
@@ -31442,7 +31442,6 @@
 		"appt_date": "7/2/2018",
 		"recognition_count": 0,
 		"arrest_count": 75,
-		"command": "115 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "115 PRECINCT",
@@ -31472,7 +31471,8 @@
 				"misdemeanor": 47
 			},
 			"awards": []
-		}
+		},
+		"command": "115 PRECINCT"
 	},
 	{
 		"taxid": 964506,
@@ -33582,7 +33582,6 @@
 		"appt_date": "10/18/2017",
 		"recognition_count": 0,
 		"arrest_count": 16,
-		"command": "EXTENDED LEAVE SERVICES GROUP",
 		"reports": {
 			"summary": {
 				"command": "EXTENDED LEAVE SERVICES GROUP",
@@ -33607,7 +33606,8 @@
 				"misdemeanor": 13
 			},
 			"awards": []
-		}
+		},
+		"command": "EXTENDED LEAVE SERVICES GROUP"
 	},
 	{
 		"taxid": 936557,

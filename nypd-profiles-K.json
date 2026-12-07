@@ -17217,7 +17217,6 @@
 		"appt_date": "7/1/2019",
 		"recognition_count": 0,
 		"arrest_count": 21,
-		"command": "HOUSING PSA 3",
 		"reports": {
 			"summary": {
 				"command": "HOUSING PSA 3",
@@ -17242,7 +17241,8 @@
 				"misdemeanor": 14
 			},
 			"awards": []
-		}
+		},
+		"command": "HOUSING PSA 3"
 	},
 	{
 		"taxid": 945876,
@@ -31269,7 +31269,6 @@
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
 		"arrest_count": 21,
-		"command": "072 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "072 PRECINCT",
@@ -31295,7 +31294,8 @@
 				"violation": 1
 			},
 			"awards": []
-		}
+		},
+		"command": "072 PRECINCT"
 	},
 	{
 		"taxid": 987421,
@@ -37560,7 +37560,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 101,
-				"misdemeanor": 55,
+				"misdemeanor": 56,
 				"violation": 1
 			},
 			"awards": [
@@ -59763,7 +59763,6 @@
 		"appt_date": "7/7/2021",
 		"recognition_count": 15,
 		"arrest_count": 121,
-		"command": "060 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "060 PRECINCT",
@@ -59773,7 +59772,13 @@
 				"shield_no": "27111",
 				"appt_date": "7/7/2021"
 			},
-			"ranks": [],
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "7/7/2021",
+					"shield_no": "27111"
+				}
+			],
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
@@ -59843,7 +59848,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "060 PRECINCT"
 	},
 	{
 		"taxid": 970643,
@@ -65818,7 +65824,6 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 27,
 		"arrest_count": 177,
-		"command": "PSB COMMUNITY RESPONSE TEAM",
 		"reports": {
 			"summary": {
 				"command": "PSB COMMUNITY RESPONSE TEAM",
@@ -65828,7 +65833,18 @@
 				"shield_no": "4335",
 				"appt_date": "1/9/2012"
 			},
-			"ranks": [],
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "1/9/2012",
+					"shield_no": "7751"
+				},
+				{
+					"rank": "SERGEANT",
+					"date": "6/25/2020",
+					"shield_no": "4335"
+				}
+			],
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
@@ -65948,7 +65964,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "PSB COMMUNITY RESPONSE TEAM"
 	},
 	{
 		"taxid": 957754,
