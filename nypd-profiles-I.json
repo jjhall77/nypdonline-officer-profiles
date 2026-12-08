@@ -229,7 +229,6 @@
 		"appt_date": "10/19/2022",
 		"recognition_count": 0,
 		"arrest_count": 56,
-		"command": "121 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "121 PRECINCT",
@@ -254,7 +253,8 @@
 				"misdemeanor": 37
 			},
 			"awards": []
-		}
+		},
+		"command": "121 PRECINCT"
 	},
 	{
 		"taxid": 952876,
@@ -336,7 +336,6 @@
 		"appt_date": "7/11/2012",
 		"recognition_count": 0,
 		"arrest_count": 242,
-		"command": "INTERNAL AFFAIRS BUREAU",
 		"reports": {
 			"summary": {
 				"command": "INTERNAL AFFAIRS BUREAU",
@@ -377,7 +376,8 @@
 				"violation": 31
 			},
 			"awards": []
-		}
+		},
+		"command": "INTERNAL AFFAIRS BUREAU"
 	},
 	{
 		"taxid": 935039,
@@ -1119,7 +1119,6 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 37,
-		"command": "120 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "120 PRECINCT",
@@ -1144,7 +1143,8 @@
 				"misdemeanor": 23
 			},
 			"awards": []
-		}
+		},
+		"command": "120 PRECINCT"
 	},
 	{
 		"taxid": 975547,
@@ -1157,7 +1157,6 @@
 		"appt_date": "10/19/2022",
 		"recognition_count": 0,
 		"arrest_count": 27,
-		"command": "007 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "007 PRECINCT",
@@ -1182,7 +1181,8 @@
 				"misdemeanor": 22
 			},
 			"awards": []
-		}
+		},
+		"command": "007 PRECINCT"
 	},
 	{
 		"taxid": 974199,
@@ -1400,62 +1400,6 @@
 			]
 		},
 		"command": "HOUSING PSA 1"
-	},
-	{
-		"taxid": 963075,
-		"full_name": "IBRAHIM, OMAR",
-		"first_name": "OMAR",
-		"last_name": "IBRAHIM",
-		"middle_initial": "",
-		"rank": "DETECTIVE 3RD GRADE",
-		"shield_no": "2750",
-		"appt_date": "1/4/2017",
-		"recognition_count": 3,
-		"arrest_count": 124,
-		"reports": {
-			"summary": {
-				"command": "INTEL CIS FIO PROGRAM",
-				"assignment_date": "3/24/2023",
-				"ethnicity": "HISPANIC",
-				"rank_desc": "DETECTIVE 3RD GRADE",
-				"shield_no": "2750",
-				"appt_date": "1/4/2017"
-			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "1/4/2017",
-					"shield_no": "22199"
-				},
-				{
-					"rank": "DETECTIVE",
-					"date": "10/30/2025",
-					"shield_no": "2750"
-				}
-			],
-			"documents": [],
-			"disciplineHistory": [],
-			"discipline": [],
-			"arrests": {
-				"felony": 61,
-				"misdemeanor": 63
-			},
-			"awards": [
-				{
-					"date": "2/4/2023",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "7/22/2021",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "7/5/2019",
-					"name": "EXCELLENT POLICE DUTY"
-				}
-			]
-		},
-		"command": "INTEL CIS FIO PROGRAM"
 	},
 	{
 		"taxid": 970608,
@@ -1989,7 +1933,6 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 12,
-		"command": "HOUSING PSA 2",
 		"reports": {
 			"summary": {
 				"command": "HOUSING PSA 2",
@@ -2014,7 +1957,8 @@
 				"misdemeanor": 7
 			},
 			"awards": []
-		}
+		},
+		"command": "HOUSING PSA 2"
 	},
 	{
 		"taxid": 985640,
@@ -4555,7 +4499,8 @@
 		"shield_no": "22696",
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
-		"arrest_count": 9,
+		"arrest_count": 10,
+		"command": "TRANSIT DISTRICT 33",
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 33",
@@ -4577,11 +4522,10 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 1,
-				"misdemeanor": 8
+				"misdemeanor": 9
 			},
 			"awards": []
-		},
-		"command": "TRANSIT DISTRICT 33"
+		}
 	},
 	{
 		"taxid": 984464,
@@ -7037,8 +6981,8 @@
 		"arrest_count": 11,
 		"reports": {
 			"summary": {
-				"command": "CANDIDATE ASSESSMENT DIVISION",
-				"assignment_date": "11/23/2026",
+				"command": "073 PRECINCT",
+				"assignment_date": "11/30/2026",
 				"ethnicity": "BLACK",
 				"rank_desc": "POLICE OFFICER",
 				"shield_no": "23116",
@@ -7060,7 +7004,7 @@
 			},
 			"awards": []
 		},
-		"command": "CANDIDATE ASSESSMENT DIVISION"
+		"command": "073 PRECINCT"
 	},
 	{
 		"taxid": 979239,
@@ -10590,7 +10534,9 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"felony": 1
+			},
 			"awards": []
 		},
 		"command": "113 PRECINCT"
@@ -12995,7 +12941,7 @@
 		"shield_no": "3789",
 		"appt_date": "7/9/2013",
 		"recognition_count": 16,
-		"arrest_count": 113,
+		"arrest_count": 0,
 		"command": "100 PRECINCT",
 		"reports": {
 			"summary": {
@@ -13892,6 +13838,7 @@
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
 		"arrest_count": 17,
+		"command": "018 PCT-MIDTOWN NO. PCT",
 		"reports": {
 			"summary": {
 				"command": "018 PCT-MIDTOWN NO. PCT",
@@ -13916,8 +13863,7 @@
 				"misdemeanor": 12
 			},
 			"awards": []
-		},
-		"command": "018 PCT-MIDTOWN NO. PCT"
+		}
 	},
 	{
 		"taxid": 983328,
@@ -15627,6 +15573,7 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 5,
+		"command": "009 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "009 PRECINCT",
@@ -15636,13 +15583,7 @@
 				"shield_no": "24084",
 				"appt_date": "1/29/2025"
 			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "1/29/2025",
-					"shield_no": "24084"
-				}
-			],
+			"ranks": [],
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
@@ -15651,8 +15592,7 @@
 				"misdemeanor": 4
 			},
 			"awards": []
-		},
-		"command": "009 PRECINCT"
+		}
 	},
 	{
 		"taxid": 980995,
@@ -16709,7 +16649,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 2,
+				"felony": 4,
 				"misdemeanor": 7,
 				"violation": 3
 			},
@@ -17265,6 +17205,7 @@
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
 		"arrest_count": 15,
+		"command": "067 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "067 PRECINCT",
@@ -17289,8 +17230,7 @@
 				"misdemeanor": 12
 			},
 			"awards": []
-		},
-		"command": "067 PRECINCT"
+		}
 	},
 	{
 		"taxid": 984474,
