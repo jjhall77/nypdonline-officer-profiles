@@ -9,7 +9,7 @@
 		"shield_no": "7248",
 		"appt_date": "4/24/2024",
 		"recognition_count": 0,
-		"arrest_count": 31,
+		"arrest_count": 32,
 		"command": "014 PCT-MIDTOWN SO. PCT",
 		"reports": {
 			"summary": {
@@ -31,7 +31,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 10,
+				"felony": 11,
 				"misdemeanor": 21
 			},
 			"awards": []
@@ -47,7 +47,7 @@
 		"shield_no": "27295",
 		"appt_date": "7/5/2023",
 		"recognition_count": 1,
-		"arrest_count": 170,
+		"arrest_count": 171,
 		"command": "TRANSIT DISTRICT 33",
 		"reports": {
 			"summary": {
@@ -70,7 +70,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 8,
-				"misdemeanor": 146,
+				"misdemeanor": 147,
 				"other": 2,
 				"violation": 14
 			},
@@ -361,6 +361,7 @@
 		"appt_date": "7/8/2015",
 		"recognition_count": 28,
 		"arrest_count": 318,
+		"command": "MAJOR CASE UNIT",
 		"reports": {
 			"summary": {
 				"command": "MAJOR CASE UNIT",
@@ -503,8 +504,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "MAJOR CASE UNIT"
+		}
 	},
 	{
 		"taxid": 968388,
@@ -516,7 +516,7 @@
 		"shield_no": "9553",
 		"appt_date": "10/7/2019",
 		"recognition_count": 3,
-		"arrest_count": 196,
+		"arrest_count": 197,
 		"command": "047 DOMESTIC VIOLENCE SQUAD",
 		"reports": {
 			"summary": {
@@ -914,7 +914,8 @@
 		"shield_no": "15657",
 		"appt_date": "10/19/2022",
 		"recognition_count": 0,
-		"arrest_count": 247,
+		"arrest_count": 248,
+		"command": "072 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "072 PRECINCT",
@@ -935,13 +936,12 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 127,
+				"felony": 128,
 				"misdemeanor": 117,
 				"violation": 3
 			},
 			"awards": []
-		},
-		"command": "072 PRECINCT"
+		}
 	},
 	{
 		"taxid": 965707,
@@ -1349,7 +1349,7 @@
 		"shield_no": "24320",
 		"appt_date": "1/4/2017",
 		"recognition_count": 0,
-		"arrest_count": 45,
+		"arrest_count": 47,
 		"command": "HIGHWAY UNIT 1",
 		"reports": {
 			"summary": {
@@ -1856,6 +1856,7 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 0,
 		"arrest_count": 53,
+		"command": "STRATEGIC RESP GRP 2 BRONX",
 		"reports": {
 			"summary": {
 				"command": "STRATEGIC RESP GRP 2 BRONX",
@@ -1886,8 +1887,7 @@
 				"violation": 1
 			},
 			"awards": []
-		},
-		"command": "STRATEGIC RESP GRP 2 BRONX"
+		}
 	},
 	{
 		"taxid": 943204,
@@ -2050,6 +2050,7 @@
 		"appt_date": "1/9/2013",
 		"recognition_count": 64,
 		"arrest_count": 79,
+		"command": "PATROL SERVICES BUREAU",
 		"reports": {
 			"summary": {
 				"command": "PATROL SERVICES BUREAU",
@@ -2375,8 +2376,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "PATROL SERVICES BUREAU"
+		}
 	},
 	{
 		"taxid": 958541,
@@ -2509,6 +2509,7 @@
 		"appt_date": "10/11/2016",
 		"recognition_count": 33,
 		"arrest_count": 140,
+		"command": "034 DET SQUAD",
 		"reports": {
 			"summary": {
 				"command": "034 DET SQUAD",
@@ -2672,8 +2673,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "034 DET SQUAD"
+		}
 	},
 	{
 		"taxid": 987268,
@@ -3615,6 +3615,7 @@
 		"appt_date": "10/11/2016",
 		"recognition_count": 1,
 		"arrest_count": 37,
+		"command": "106 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "106 PRECINCT",
@@ -3655,8 +3656,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "106 PRECINCT"
+		}
 	},
 	{
 		"taxid": 960489,
@@ -4656,6 +4656,7 @@
 		"appt_date": "7/11/2012",
 		"recognition_count": 20,
 		"arrest_count": 202,
+		"command": "019 DET SQUAD",
 		"reports": {
 			"summary": {
 				"command": "019 DET SQUAD",
@@ -4766,8 +4767,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "019 DET SQUAD"
+		}
 	},
 	{
 		"taxid": 945686,
@@ -4865,6 +4865,7 @@
 		"appt_date": "4/13/2022",
 		"recognition_count": 4,
 		"arrest_count": 59,
+		"command": "HOUSING PSA 2",
 		"reports": {
 			"summary": {
 				"command": "HOUSING PSA 2",
@@ -4907,8 +4908,7 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		},
-		"command": "HOUSING PSA 2"
+		}
 	},
 	{
 		"taxid": 950370,
@@ -5048,6 +5048,7 @@
 		"appt_date": "4/18/2022",
 		"recognition_count": 0,
 		"arrest_count": 30,
+		"command": "090 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "090 PRECINCT",
@@ -5072,8 +5073,7 @@
 				"misdemeanor": 18
 			},
 			"awards": []
-		},
-		"command": "090 PRECINCT"
+		}
 	},
 	{
 		"taxid": 938420,
@@ -5481,6 +5481,7 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 16,
 		"arrest_count": 212,
+		"command": "TECH. ASSIST. & RESPONSE UNIT",
 		"reports": {
 			"summary": {
 				"command": "TECH. ASSIST. & RESPONSE UNIT",
@@ -5576,8 +5577,7 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		},
-		"command": "TECH. ASSIST. & RESPONSE UNIT"
+		}
 	},
 	{
 		"taxid": 966553,
@@ -5627,7 +5627,8 @@
 		"shield_no": "4338",
 		"appt_date": "7/6/2010",
 		"recognition_count": 1,
-		"arrest_count": 180,
+		"arrest_count": 181,
+		"command": "083 DET SQUAD",
 		"reports": {
 			"summary": {
 				"command": "083 DET SQUAD",
@@ -5653,7 +5654,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 74,
+				"felony": 75,
 				"misdemeanor": 101,
 				"violation": 5
 			},
@@ -5663,8 +5664,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "083 DET SQUAD"
+		}
 	},
 	{
 		"taxid": 978481,
@@ -6300,6 +6300,7 @@
 		"appt_date": "4/13/2022",
 		"recognition_count": 0,
 		"arrest_count": 15,
+		"command": "TRANSIT DISTRICT 23",
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 23",
@@ -6325,8 +6326,7 @@
 				"violation": 2
 			},
 			"awards": []
-		},
-		"command": "TRANSIT DISTRICT 23"
+		}
 	},
 	{
 		"taxid": 977705,
@@ -6959,6 +6959,7 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 1,
 		"arrest_count": 87,
+		"command": "109 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "109 PRECINCT",
@@ -6990,8 +6991,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "109 PRECINCT"
+		}
 	},
 	{
 		"taxid": 949934,
@@ -7280,6 +7280,7 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 15,
+		"command": "HOUSING PSA 4",
 		"reports": {
 			"summary": {
 				"command": "HOUSING PSA 4",
@@ -7304,8 +7305,7 @@
 				"misdemeanor": 10
 			},
 			"awards": []
-		},
-		"command": "HOUSING PSA 4"
+		}
 	},
 	{
 		"taxid": 945690,
@@ -7477,6 +7477,7 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 0,
 		"arrest_count": 109,
+		"command": "COURT MONITORING UNIT 1 (MS/BS/BN/SI)",
 		"reports": {
 			"summary": {
 				"command": "COURT MONITORING UNIT 1 (MS/BS/BN/SI)",
@@ -7507,8 +7508,7 @@
 				"violation": 12
 			},
 			"awards": []
-		},
-		"command": "COURT MONITORING UNIT 1 (MS/BS/BN/SI)"
+		}
 	},
 	{
 		"taxid": 926798,
@@ -7929,7 +7929,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 10,
+				"felony": 11,
 				"misdemeanor": 18
 			},
 			"awards": []
@@ -8525,6 +8525,7 @@
 		"appt_date": "4/13/2022",
 		"recognition_count": 0,
 		"arrest_count": 27,
+		"command": "MANHATTAN COURT SECTION",
 		"reports": {
 			"summary": {
 				"command": "MANHATTAN COURT SECTION",
@@ -8549,8 +8550,7 @@
 				"misdemeanor": 14
 			},
 			"awards": []
-		},
-		"command": "MANHATTAN COURT SECTION"
+		}
 	},
 	{
 		"taxid": 947909,
@@ -8617,6 +8617,7 @@
 		"appt_date": "4/13/2022",
 		"recognition_count": 0,
 		"arrest_count": 35,
+		"command": "123 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "123 PRECINCT",
@@ -8641,8 +8642,7 @@
 				"misdemeanor": 27
 			},
 			"awards": []
-		},
-		"command": "123 PRECINCT"
+		}
 	},
 	{
 		"taxid": 976951,
@@ -8931,7 +8931,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 95,
+				"felony": 96,
 				"misdemeanor": 82
 			},
 			"awards": [
@@ -9757,6 +9757,7 @@
 		"appt_date": "10/19/2022",
 		"recognition_count": 0,
 		"arrest_count": 15,
+		"command": "HOUSING PSA 5",
 		"reports": {
 			"summary": {
 				"command": "HOUSING PSA 5",
@@ -9781,8 +9782,7 @@
 				"misdemeanor": 10
 			},
 			"awards": []
-		},
-		"command": "HOUSING PSA 5"
+		}
 	},
 	{
 		"taxid": 983162,
@@ -9871,7 +9871,8 @@
 		"shield_no": "9154",
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
-		"arrest_count": 17,
+		"arrest_count": 18,
+		"command": "019 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "019 PRECINCT",
@@ -9892,12 +9893,11 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 7,
+				"felony": 8,
 				"misdemeanor": 10
 			},
 			"awards": []
-		},
-		"command": "019 PRECINCT"
+		}
 	},
 	{
 		"taxid": 974833,
@@ -9910,6 +9910,7 @@
 		"appt_date": "7/13/2022",
 		"recognition_count": 0,
 		"arrest_count": 27,
+		"command": "PAID DETAIL UNIT",
 		"reports": {
 			"summary": {
 				"command": "PAID DETAIL UNIT",
@@ -9934,8 +9935,7 @@
 				"misdemeanor": 21
 			},
 			"awards": []
-		},
-		"command": "PAID DETAIL UNIT"
+		}
 	},
 	{
 		"taxid": 978483,
@@ -9947,7 +9947,7 @@
 		"shield_no": "15082",
 		"appt_date": "1/3/2024",
 		"recognition_count": 0,
-		"arrest_count": 73,
+		"arrest_count": 74,
 		"command": "076 PRECINCT",
 		"reports": {
 			"summary": {
@@ -9971,7 +9971,7 @@
 			"arrests": {
 				"infraction": 1,
 				"felony": 23,
-				"misdemeanor": 48,
+				"misdemeanor": 49,
 				"violation": 1
 			},
 			"awards": []
@@ -10325,6 +10325,7 @@
 		"appt_date": "7/18/1996",
 		"recognition_count": 0,
 		"arrest_count": 116,
+		"command": "043 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "043 PRECINCT",
@@ -10350,8 +10351,7 @@
 				"misdemeanor": 90
 			},
 			"awards": []
-		},
-		"command": "043 PRECINCT"
+		}
 	},
 	{
 		"taxid": 940911,
@@ -10430,6 +10430,7 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 7,
 		"arrest_count": 102,
+		"command": "EMER SERV SQ 08",
 		"reports": {
 			"summary": {
 				"command": "EMER SERV SQ 08",
@@ -10490,8 +10491,7 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		},
-		"command": "EMER SERV SQ 08"
+		}
 	},
 	{
 		"taxid": 953838,
@@ -10816,6 +10816,7 @@
 		"appt_date": "7/1/2019",
 		"recognition_count": 18,
 		"arrest_count": 174,
+		"command": "BKLYN SOUTH VICE MODULE",
 		"reports": {
 			"summary": {
 				"command": "BKLYN SOUTH VICE MODULE",
@@ -10918,8 +10919,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "BKLYN SOUTH VICE MODULE"
+		}
 	},
 	{
 		"taxid": 984279,
@@ -11535,6 +11535,7 @@
 		"appt_date": "7/8/2015",
 		"recognition_count": 18,
 		"arrest_count": 172,
+		"command": "023 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "023 PRECINCT",
@@ -11639,8 +11640,7 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		},
-		"command": "023 PRECINCT"
+		}
 	},
 	{
 		"taxid": 966555,
@@ -12001,6 +12001,7 @@
 		"appt_date": "7/11/2012",
 		"recognition_count": 0,
 		"arrest_count": 121,
+		"command": "LICENSE DIVISION",
 		"reports": {
 			"summary": {
 				"command": "LICENSE DIVISION",
@@ -12036,8 +12037,7 @@
 				"violation": 2
 			},
 			"awards": []
-		},
-		"command": "LICENSE DIVISION"
+		}
 	},
 	{
 		"taxid": 941703,
@@ -12146,6 +12146,7 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 26,
+		"command": "034 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "034 PRECINCT",
@@ -12170,8 +12171,7 @@
 				"misdemeanor": 17
 			},
 			"awards": []
-		},
-		"command": "034 PRECINCT"
+		}
 	},
 	{
 		"taxid": 946968,
@@ -12747,7 +12747,7 @@
 		"shield_no": "17378",
 		"appt_date": "8/20/2025",
 		"recognition_count": 0,
-		"arrest_count": 19,
+		"arrest_count": 20,
 		"command": "041 PCT FIELD TRAINING UNIT",
 		"reports": {
 			"summary": {
@@ -13206,6 +13206,7 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 1,
 		"arrest_count": 111,
+		"command": "102 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "102 PRECINCT",
@@ -13236,8 +13237,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "102 PRECINCT"
+		}
 	},
 	{
 		"taxid": 958548,
@@ -15102,7 +15102,8 @@
 		"shield_no": "14435",
 		"appt_date": "4/13/2022",
 		"recognition_count": 1,
-		"arrest_count": 219,
+		"arrest_count": 220,
+		"command": "070 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "070 PRECINCT",
@@ -15123,7 +15124,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 148,
+				"felony": 149,
 				"misdemeanor": 71
 			},
 			"awards": [
@@ -15132,8 +15133,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "070 PRECINCT"
+		}
 	},
 	{
 		"taxid": 981270,
@@ -15720,6 +15720,7 @@
 		"appt_date": "10/19/2022",
 		"recognition_count": 9,
 		"arrest_count": 226,
+		"command": "110 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "110 PRECINCT",
@@ -15781,8 +15782,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "110 PRECINCT"
+		}
 	},
 	{
 		"taxid": 987273,
@@ -16322,7 +16322,7 @@
 		"shield_no": "9320",
 		"appt_date": "4/24/2024",
 		"recognition_count": 7,
-		"arrest_count": 154,
+		"arrest_count": 159,
 		"command": "046 PRECINCT",
 		"reports": {
 			"summary": {
@@ -16344,8 +16344,8 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 70,
-				"misdemeanor": 83,
+				"felony": 73,
+				"misdemeanor": 85,
 				"violation": 1
 			},
 			"awards": [
@@ -17886,6 +17886,7 @@
 		"appt_date": "8/30/1993",
 		"recognition_count": 1,
 		"arrest_count": 1,
+		"command": "LAB EVIDENCE CTRL & SECURITY",
 		"reports": {
 			"summary": {
 				"command": "LAB EVIDENCE CTRL & SECURITY",
@@ -17919,8 +17920,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "LAB EVIDENCE CTRL & SECURITY"
+		}
 	},
 	{
 		"taxid": 953839,
@@ -18992,6 +18992,7 @@
 		"appt_date": "4/13/2022",
 		"recognition_count": 1,
 		"arrest_count": 10,
+		"command": "BROOKLYN COURT SECTION",
 		"reports": {
 			"summary": {
 				"command": "BROOKLYN COURT SECTION",
@@ -19021,8 +19022,7 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		},
-		"command": "BROOKLYN COURT SECTION"
+		}
 	},
 	{
 		"taxid": 945695,
@@ -19835,6 +19835,7 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 2,
 		"arrest_count": 520,
+		"command": "BRONX NORTH OPER NIGHT WATCH",
 		"reports": {
 			"summary": {
 				"command": "BRONX NORTH OPER NIGHT WATCH",
@@ -19874,8 +19875,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "BRONX NORTH OPER NIGHT WATCH"
+		}
 	},
 	{
 		"taxid": 987275,
@@ -20087,6 +20087,7 @@
 		"appt_date": "4/13/2022",
 		"recognition_count": 0,
 		"arrest_count": 24,
+		"command": "EXTENDED LEAVE SERVICES GROUP",
 		"reports": {
 			"summary": {
 				"command": "EXTENDED LEAVE SERVICES GROUP",
@@ -20112,8 +20113,7 @@
 				"misdemeanor": 19
 			},
 			"awards": []
-		},
-		"command": "EXTENDED LEAVE SERVICES GROUP"
+		}
 	},
 	{
 		"taxid": 985475,
@@ -20639,6 +20639,7 @@
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
 		"arrest_count": 22,
+		"command": "025 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "025 PRECINCT",
@@ -20665,8 +20666,7 @@
 				"violation": 1
 			},
 			"awards": []
-		},
-		"command": "025 PRECINCT"
+		}
 	},
 	{
 		"taxid": 970505,
@@ -21276,6 +21276,7 @@
 		"appt_date": "7/11/2012",
 		"recognition_count": 9,
 		"arrest_count": 306,
+		"command": "113 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "113 PRECINCT",
@@ -21344,8 +21345,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "113 PRECINCT"
+		}
 	},
 	{
 		"taxid": 958555,
@@ -21832,6 +21832,7 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 34,
 		"arrest_count": 375,
+		"command": "CHIEF OF DEPARTMENT",
 		"reports": {
 			"summary": {
 				"command": "CHIEF OF DEPARTMENT",
@@ -22000,8 +22001,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "CHIEF OF DEPARTMENT"
+		}
 	},
 	{
 		"taxid": 965711,
@@ -22501,6 +22501,7 @@
 		"appt_date": "4/22/2026",
 		"recognition_count": 0,
 		"arrest_count": 0,
+		"command": "060 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "060 PRECINCT",
@@ -22522,8 +22523,7 @@
 			"discipline": [],
 			"arrests": {},
 			"awards": []
-		},
-		"command": "060 PRECINCT"
+		}
 	},
 	{
 		"taxid": 969678,
@@ -22914,6 +22914,7 @@
 		"appt_date": "12/8/1997",
 		"recognition_count": 1,
 		"arrest_count": 4,
+		"command": "FAMILY ASSISTANCE SECTION",
 		"reports": {
 			"summary": {
 				"command": "FAMILY ASSISTANCE SECTION",
@@ -22958,8 +22959,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "FAMILY ASSISTANCE SECTION"
+		}
 	},
 	{
 		"taxid": 941274,
@@ -23155,7 +23155,7 @@
 		"shield_no": "19592",
 		"appt_date": "4/26/2023",
 		"recognition_count": 0,
-		"arrest_count": 148,
+		"arrest_count": 153,
 		"command": "PBXS COMMUNITY RESPONSE TEAM",
 		"reports": {
 			"summary": {
@@ -23178,8 +23178,8 @@
 			"discipline": [],
 			"arrests": {
 				"infraction": 1,
-				"felony": 33,
-				"misdemeanor": 114
+				"felony": 35,
+				"misdemeanor": 117
 			},
 			"awards": []
 		}
@@ -23304,6 +23304,7 @@
 		"appt_date": "8/20/2025",
 		"recognition_count": 0,
 		"arrest_count": 15,
+		"command": "PSA 5 FIELD TRAINING UNIT",
 		"reports": {
 			"summary": {
 				"command": "PSA 5 FIELD TRAINING UNIT",
@@ -23327,8 +23328,7 @@
 				"misdemeanor": 15
 			},
 			"awards": []
-		},
-		"command": "PSA 5 FIELD TRAINING UNIT"
+		}
 	},
 	{
 		"taxid": 962383,
@@ -23539,6 +23539,7 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 1,
 		"arrest_count": 164,
+		"command": "047 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "047 PRECINCT",
@@ -23575,8 +23576,7 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		},
-		"command": "047 PRECINCT"
+		}
 	},
 	{
 		"taxid": 955905,
@@ -24701,7 +24701,7 @@
 		"shield_no": "24611",
 		"appt_date": "10/25/2023",
 		"recognition_count": 0,
-		"arrest_count": 63,
+		"arrest_count": 64,
 		"command": "023 PRECINCT",
 		"reports": {
 			"summary": {
@@ -24723,7 +24723,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 17,
+				"felony": 18,
 				"misdemeanor": 45,
 				"violation": 1
 			},
@@ -25217,6 +25217,7 @@
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
 		"arrest_count": 41,
+		"command": "040 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "040 PRECINCT",
@@ -25241,8 +25242,7 @@
 				"misdemeanor": 31
 			},
 			"awards": []
-		},
-		"command": "040 PRECINCT"
+		}
 	},
 	{
 		"taxid": 978330,
@@ -25603,6 +25603,7 @@
 		"appt_date": "7/13/2022",
 		"recognition_count": 0,
 		"arrest_count": 60,
+		"command": "020 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "020 PRECINCT",
@@ -25627,8 +25628,7 @@
 				"misdemeanor": 49
 			},
 			"awards": []
-		},
-		"command": "020 PRECINCT"
+		}
 	},
 	{
 		"taxid": 985480,
@@ -25640,7 +25640,7 @@
 		"shield_no": "18419",
 		"appt_date": "4/22/2026",
 		"recognition_count": 0,
-		"arrest_count": 0,
+		"arrest_count": 1,
 		"command": "090 PRECINCT",
 		"reports": {
 			"summary": {
@@ -25856,6 +25856,7 @@
 		"appt_date": "10/19/2022",
 		"recognition_count": 0,
 		"arrest_count": 14,
+		"command": "EXTENDED LEAVE SERVICES GROUP",
 		"reports": {
 			"summary": {
 				"command": "EXTENDED LEAVE SERVICES GROUP",
@@ -25880,8 +25881,7 @@
 				"misdemeanor": 12
 			},
 			"awards": []
-		},
-		"command": "EXTENDED LEAVE SERVICES GROUP"
+		}
 	},
 	{
 		"taxid": 967863,
@@ -25894,6 +25894,7 @@
 		"appt_date": "7/1/2019",
 		"recognition_count": 1,
 		"arrest_count": 94,
+		"command": "047 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "047 PRECINCT",
@@ -25923,8 +25924,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "047 PRECINCT"
+		}
 	},
 	{
 		"taxid": 947746,
@@ -26137,6 +26137,7 @@
 		"appt_date": "7/11/2012",
 		"recognition_count": 2,
 		"arrest_count": 153,
+		"command": "DBQS EVIDENCE COLLECTION TEAM",
 		"reports": {
 			"summary": {
 				"command": "DBQS EVIDENCE COLLECTION TEAM",
@@ -26177,8 +26178,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "DBQS EVIDENCE COLLECTION TEAM"
+		}
 	},
 	{
 		"taxid": 978486,
@@ -26190,7 +26190,7 @@
 		"shield_no": "14003",
 		"appt_date": "1/3/2024",
 		"recognition_count": 0,
-		"arrest_count": 55,
+		"arrest_count": 56,
 		"command": "120 PRECINCT",
 		"reports": {
 			"summary": {
@@ -27346,6 +27346,7 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 4,
 		"arrest_count": 280,
+		"command": "BROOKLYN ADULT SEX CRIMES SQUAD",
 		"reports": {
 			"summary": {
 				"command": "BROOKLYN ADULT SEX CRIMES SQUAD",
@@ -27408,8 +27409,7 @@
 					"name": "MEDAL FOR VALOR"
 				}
 			]
-		},
-		"command": "BROOKLYN ADULT SEX CRIMES SQUAD"
+		}
 	},
 	{
 		"taxid": 956626,
@@ -27507,6 +27507,7 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 1,
+		"command": "EXTENDED LEAVE SERVICES GROUP",
 		"reports": {
 			"summary": {
 				"command": "EXTENDED LEAVE SERVICES GROUP",
@@ -27530,8 +27531,7 @@
 				"felony": 1
 			},
 			"awards": []
-		},
-		"command": "EXTENDED LEAVE SERVICES GROUP"
+		}
 	},
 	{
 		"taxid": 947747,
@@ -29101,6 +29101,7 @@
 		"appt_date": "7/15/2022",
 		"recognition_count": 3,
 		"arrest_count": 128,
+		"command": "024 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "024 PRECINCT",
@@ -29139,8 +29140,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "024 PRECINCT"
+		}
 	},
 	{
 		"taxid": 975456,
@@ -29153,6 +29153,7 @@
 		"appt_date": "10/19/2022",
 		"recognition_count": 0,
 		"arrest_count": 2,
+		"command": "EXTENDED LEAVE SERVICES GROUP",
 		"reports": {
 			"summary": {
 				"command": "EXTENDED LEAVE SERVICES GROUP",
@@ -29177,8 +29178,7 @@
 				"misdemeanor": 1
 			},
 			"awards": []
-		},
-		"command": "EXTENDED LEAVE SERVICES GROUP"
+		}
 	},
 	{
 		"taxid": 951720,
@@ -29191,6 +29191,7 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 0,
 		"arrest_count": 105,
+		"command": "090 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "090 PRECINCT",
@@ -29216,8 +29217,7 @@
 				"violation": 10
 			},
 			"awards": []
-		},
-		"command": "090 PRECINCT"
+		}
 	},
 	{
 		"taxid": 976653,
@@ -29272,7 +29272,7 @@
 		"shield_no": "7195",
 		"appt_date": "10/11/2016",
 		"recognition_count": 2,
-		"arrest_count": 212,
+		"arrest_count": 214,
 		"command": "BRONX CHILD ABUSE SQUAD",
 		"reports": {
 			"summary": {
@@ -29659,6 +29659,7 @@
 		"appt_date": "10/19/2022",
 		"recognition_count": 1,
 		"arrest_count": 78,
+		"command": "044 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "044 PRECINCT",
@@ -29688,8 +29689,7 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		},
-		"command": "044 PRECINCT"
+		}
 	},
 	{
 		"taxid": 974091,
@@ -29748,7 +29748,7 @@
 		"shield_no": "18190",
 		"appt_date": "1/3/2024",
 		"recognition_count": 0,
-		"arrest_count": 21,
+		"arrest_count": 22,
 		"command": "042 PRECINCT",
 		"reports": {
 			"summary": {
@@ -29770,7 +29770,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 6,
+				"felony": 7,
 				"misdemeanor": 15
 			},
 			"awards": []
@@ -29823,7 +29823,7 @@
 		"shield_no": "5806",
 		"appt_date": "1/3/2024",
 		"recognition_count": 0,
-		"arrest_count": 37,
+		"arrest_count": 38,
 		"command": "048 PRECINCT",
 		"reports": {
 			"summary": {
@@ -29845,7 +29845,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 14,
+				"felony": 15,
 				"misdemeanor": 23
 			},
 			"awards": []
@@ -30408,7 +30408,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 20,
-				"misdemeanor": 46
+				"misdemeanor": 48
 			},
 			"awards": [
 				{
@@ -30635,7 +30635,8 @@
 		"shield_no": "4352",
 		"appt_date": "4/15/2019",
 		"recognition_count": 14,
-		"arrest_count": 319,
+		"arrest_count": 320,
+		"command": "110TH DET SQUAD",
 		"reports": {
 			"summary": {
 				"command": "110TH DET SQUAD",
@@ -30661,7 +30662,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 176,
+				"felony": 177,
 				"misdemeanor": 142,
 				"violation": 1
 			},
@@ -30723,8 +30724,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "110TH DET SQUAD"
+		}
 	},
 	{
 		"taxid": 948940,
@@ -31615,6 +31615,7 @@
 		"appt_date": "7/3/2024",
 		"recognition_count": 0,
 		"arrest_count": 19,
+		"command": "032 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "032 PRECINCT",
@@ -31639,8 +31640,7 @@
 				"misdemeanor": 10
 			},
 			"awards": []
-		},
-		"command": "032 PRECINCT"
+		}
 	},
 	{
 		"taxid": 941716,
@@ -32057,7 +32057,7 @@
 		"shield_no": "25536",
 		"appt_date": "4/26/2023",
 		"recognition_count": 0,
-		"arrest_count": 55,
+		"arrest_count": 56,
 		"command": "101 PRECINCT",
 		"reports": {
 			"summary": {
@@ -32080,7 +32080,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 18,
-				"misdemeanor": 37
+				"misdemeanor": 38
 			},
 			"awards": []
 		}
@@ -32536,6 +32536,7 @@
 		"appt_date": "10/19/2022",
 		"recognition_count": 0,
 		"arrest_count": 47,
+		"command": "040 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "040 PRECINCT",
@@ -32560,8 +32561,7 @@
 				"misdemeanor": 37
 			},
 			"awards": []
-		},
-		"command": "040 PRECINCT"
+		}
 	},
 	{
 		"taxid": 956628,
@@ -32685,6 +32685,7 @@
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
 		"arrest_count": 16,
+		"command": "105 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "105 PRECINCT",
@@ -32709,8 +32710,7 @@
 				"misdemeanor": 12
 			},
 			"awards": []
-		},
-		"command": "105 PRECINCT"
+		}
 	},
 	{
 		"taxid": 941718,
@@ -32763,6 +32763,7 @@
 		"appt_date": "4/25/2018",
 		"recognition_count": 0,
 		"arrest_count": 32,
+		"command": "020 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "020 PRECINCT",
@@ -32787,8 +32788,7 @@
 				"misdemeanor": 22
 			},
 			"awards": []
-		},
-		"command": "020 PRECINCT"
+		}
 	},
 	{
 		"taxid": 982270,
@@ -33604,6 +33604,7 @@
 		"appt_date": "7/11/2012",
 		"recognition_count": 0,
 		"arrest_count": 90,
+		"command": "HEADQUARTERS SECURITY UNIT",
 		"reports": {
 			"summary": {
 				"command": "HEADQUARTERS SECURITY UNIT",
@@ -33629,8 +33630,7 @@
 				"violation": 16
 			},
 			"awards": []
-		},
-		"command": "HEADQUARTERS SECURITY UNIT"
+		}
 	},
 	{
 		"taxid": 966561,
@@ -33643,6 +33643,7 @@
 		"appt_date": "10/24/2018",
 		"recognition_count": 0,
 		"arrest_count": 69,
+		"command": "BROOKLYN CHILD ABUSE SQUAD",
 		"reports": {
 			"summary": {
 				"command": "BROOKLYN CHILD ABUSE SQUAD",
@@ -33673,8 +33674,7 @@
 				"violation": 2
 			},
 			"awards": []
-		},
-		"command": "BROOKLYN CHILD ABUSE SQUAD"
+		}
 	},
 	{
 		"taxid": 948943,
