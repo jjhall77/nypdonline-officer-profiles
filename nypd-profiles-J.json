@@ -18456,7 +18456,12 @@
 				"felony": 9,
 				"misdemeanor": 16
 			},
-			"awards": []
+			"awards": [
+				{
+					"date": "12/15/2024",
+					"name": "EXCELLENT POLICE DUTY"
+				}
+			]
 		}
 	},
 	{
@@ -23586,8 +23591,8 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 45,
-				"misdemeanor": 63,
+				"felony": 49,
+				"misdemeanor": 64,
 				"violation": 2
 			},
 			"awards": []
@@ -35655,7 +35660,13 @@
 				"shield_no": "9066",
 				"appt_date": "4/25/2018"
 			},
-			"ranks": [],
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "4/25/2018",
+					"shield_no": "9066"
+				}
+			],
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
@@ -41373,7 +41384,9 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"misdemeanor": 1
+			},
 			"awards": []
 		}
 	},

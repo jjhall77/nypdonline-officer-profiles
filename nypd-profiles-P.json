@@ -2549,7 +2549,10 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"felony": 1,
+				"misdemeanor": 1
+			},
 			"awards": []
 		}
 	},
@@ -21658,7 +21661,9 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"felony": 5
+			},
 			"awards": []
 		}
 	},
@@ -54599,7 +54604,9 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"felony": 1
+			},
 			"awards": []
 		}
 	},
@@ -69265,7 +69272,23 @@
 				"shield_no": "176",
 				"appt_date": "1/8/2014"
 			},
-			"ranks": [],
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "1/8/2014",
+					"shield_no": "17348"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "9/28/2026",
+					"shield_no": "327"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "10/26/2026",
+					"shield_no": "176"
+				}
+			],
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
@@ -107246,7 +107269,9 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"misdemeanor": 1
+			},
 			"awards": []
 		}
 	},
@@ -114754,7 +114779,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 102,
-				"misdemeanor": 194,
+				"misdemeanor": 195,
 				"other": 1
 			},
 			"awards": [

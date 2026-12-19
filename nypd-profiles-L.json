@@ -53445,7 +53445,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 5,
-				"misdemeanor": 7
+				"misdemeanor": 8
 			},
 			"awards": []
 		}
@@ -91940,7 +91940,9 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"misdemeanor": 1
+			},
 			"awards": []
 		}
 	},
@@ -96167,7 +96169,16 @@
 				"felony": 11,
 				"misdemeanor": 32
 			},
-			"awards": []
+			"awards": [
+				{
+					"date": "11/11/2024",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "10/26/2024",
+					"name": "EXCELLENT POLICE DUTY"
+				}
+			]
 		}
 	},
 	{
@@ -96391,7 +96402,9 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"misdemeanor": 1
+			},
 			"awards": []
 		}
 	},
