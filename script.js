@@ -21,6 +21,8 @@ const reportList = {
 
 let lettersRetry = new Map()
 let officersRetry = new Map()
+// officers whose only problem is an empty training list
+let emptyTrainingRetry = new Map()
 
 let headers = {
   'Accept': 'application/json, text/plain, */*',
@@ -180,7 +182,8 @@ async function getOfficer({ officer }) {
     // retry doesnt seem to fix it
     if (!officer.reports.training || officer.reports.training.length == 0) {
       // console.error(`empty training ${officer.full_name} ${officer.taxid}`)
-      officersRetry.set(officer.taxid, officer)
+      // queued separately (2026-12-21): see emptyTrainingRetry in handleLetters
+      emptyTrainingRetry.set(officer.taxid, officer)
     }
 
     officer.reports.awards = parseAwards(allReports[6])
@@ -595,11 +598,24 @@ async function start() {
   async function handleLetters(letters) {
     for await (let letter of letters) {
       officersRetry = new Map()
+      emptyTrainingRetry = new Map()
 
       let officers = await getList({ letters: [letter] })
       officers = shuffle(officers)
       console.info(`fetching officer details ${letter} (${officers.length})`)
       officers = await handleOfficers(officers)
+
+      // Empty training (2026-12-21): from 2026-12-09 the site returned an empty
+      // Training Summary for nearly every officer, so the whole roster was
+      // queued for retry and every run fetched every officer twice. A few empty
+      // lists are worth one retry; when more than half the letter is empty the
+      // source itself is empty and a refetch cannot help.
+      if (emptyTrainingRetry.size > officers.length / 2) {
+        console.info(`${letter}: training empty for ${emptyTrainingRetry.size}/${officers.length} officers (source-wide); not retrying for training`)
+      } else {
+        emptyTrainingRetry.forEach((o, taxid) => officersRetry.set(taxid, o))
+      }
+      emptyTrainingRetry = new Map()
 
       // Retry (2026-11-25): getOfficer resets officer.reports in place, so the
       // old single retry let a failed refetch wipe a good summary (officers are
