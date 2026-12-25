@@ -366,6 +366,44 @@
 		"command": "032 PCT FIELD TRAINING UNIT"
 	},
 	{
+		"taxid": 979422,
+		"full_name": "QUACH, KEVIN",
+		"first_name": "KEVIN",
+		"last_name": "QUACH",
+		"middle_initial": "",
+		"rank": "POLICE OFFICER",
+		"shield_no": "19828",
+		"appt_date": "4/24/2024",
+		"recognition_count": 0,
+		"arrest_count": 28,
+		"reports": {
+			"summary": {
+				"command": "005 PRECINCT",
+				"assignment_date": "8/18/2025",
+				"ethnicity": "ASIAN",
+				"rank_desc": "POLICE OFFICER",
+				"shield_no": "19828",
+				"appt_date": "4/24/2024"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "4/24/2024",
+					"shield_no": "19828"
+				}
+			],
+			"documents": [],
+			"disciplineHistory": [],
+			"discipline": [],
+			"arrests": {
+				"felony": 4,
+				"misdemeanor": 24
+			},
+			"awards": []
+		},
+		"command": "005 PRECINCT"
+	},
+	{
 		"taxid": 948265,
 		"full_name": "QUACH, VICTOR",
 		"first_name": "VICTOR",
@@ -3715,10 +3753,10 @@
 		"arrest_count": 281,
 		"reports": {
 			"summary": {
-				"command": "046 PRECINCT",
-				"assignment_date": "8/19/2022",
+				"command": "UNIFORMED PROMOTIONS TRN UNIT",
+				"assignment_date": "12/23/2026",
 				"ethnicity": "HISPANIC",
-				"rank_desc": "SERGEANT",
+				"rank_desc": "LIEUTENANT",
 				"shield_no": "368",
 				"appt_date": "1/9/2012"
 			},
@@ -3980,7 +4018,7 @@
 				}
 			]
 		},
-		"command": "046 PRECINCT"
+		"command": "UNIFORMED PROMOTIONS TRN UNIT"
 	},
 	{
 		"taxid": 959429,
@@ -6006,6 +6044,11 @@
 					"rank": "POLICE OFFICER",
 					"date": "7/6/2010",
 					"shield_no": "11593"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "12/23/2026",
+					"shield_no": "3240"
 				}
 			],
 			"documents": [],
@@ -6500,6 +6543,11 @@
 				{
 					"rank": "LIEUTENANT",
 					"date": "7/30/2021",
+					"shield_no": ""
+				},
+				{
+					"rank": "CAPTAIN",
+					"date": "12/23/2026",
 					"shield_no": ""
 				}
 			],
