@@ -1038,7 +1038,6 @@
 		"appt_date": "1/8/2014",
 		"recognition_count": 0,
 		"arrest_count": 11,
-		"command": "052 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "052 PRECINCT",
@@ -1069,7 +1068,8 @@
 				"violation": 2
 			},
 			"awards": []
-		}
+		},
+		"command": "052 PRECINCT"
 	},
 	{
 		"taxid": 935998,
@@ -1240,7 +1240,6 @@
 		"appt_date": "7/14/2009",
 		"recognition_count": 5,
 		"arrest_count": 151,
-		"command": "INFO TECHNOLOGY SERVICES DIV",
 		"reports": {
 			"summary": {
 				"command": "INFO TECHNOLOGY SERVICES DIV",
@@ -1303,7 +1302,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "INFO TECHNOLOGY SERVICES DIV"
 	},
 	{
 		"taxid": 967729,
@@ -1738,7 +1738,6 @@
 		"appt_date": "7/3/2024",
 		"recognition_count": 0,
 		"arrest_count": 16,
-		"command": "023 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "023 PRECINCT",
@@ -1763,7 +1762,8 @@
 				"misdemeanor": 11
 			},
 			"awards": []
-		}
+		},
+		"command": "023 PRECINCT"
 	},
 	{
 		"taxid": 973859,
@@ -2486,7 +2486,6 @@
 		"appt_date": "7/9/2014",
 		"recognition_count": 1,
 		"arrest_count": 168,
-		"command": "PUBLIC SECURITY SECTION",
 		"reports": {
 			"summary": {
 				"command": "PUBLIC SECURITY SECTION",
@@ -2522,7 +2521,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "PUBLIC SECURITY SECTION"
 	},
 	{
 		"taxid": 975894,
@@ -3736,7 +3736,6 @@
 		"appt_date": "1/7/2015",
 		"recognition_count": 10,
 		"arrest_count": 185,
-		"command": "IAB GROUP 31",
 		"reports": {
 			"summary": {
 				"command": "IAB GROUP 31",
@@ -3814,7 +3813,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "IAB GROUP 31"
 	},
 	{
 		"taxid": 975257,
@@ -4052,7 +4052,6 @@
 		"appt_date": "1/9/2013",
 		"recognition_count": 1,
 		"arrest_count": 246,
-		"command": "BRONX TRANSIT CRIMES SQUAD",
 		"reports": {
 			"summary": {
 				"command": "BRONX TRANSIT CRIMES SQUAD",
@@ -4088,7 +4087,8 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "BRONX TRANSIT CRIMES SQUAD"
 	},
 	{
 		"taxid": 982746,
@@ -4740,7 +4740,6 @@
 		"appt_date": "1/7/2015",
 		"recognition_count": 0,
 		"arrest_count": 255,
-		"command": "114TH DET SQUAD",
 		"reports": {
 			"summary": {
 				"command": "114TH DET SQUAD",
@@ -4771,7 +4770,8 @@
 				"violation": 2
 			},
 			"awards": []
-		}
+		},
+		"command": "114TH DET SQUAD"
 	},
 	{
 		"taxid": 940121,
@@ -6154,7 +6154,6 @@
 		"appt_date": "7/8/2015",
 		"recognition_count": 0,
 		"arrest_count": 8,
-		"command": "EXTENDED LEAVE SERVICES GROUP",
 		"reports": {
 			"summary": {
 				"command": "EXTENDED LEAVE SERVICES GROUP",
@@ -6180,7 +6179,8 @@
 				"violation": 1
 			},
 			"awards": []
-		}
+		},
+		"command": "EXTENDED LEAVE SERVICES GROUP"
 	},
 	{
 		"taxid": 972319,
@@ -6498,8 +6498,8 @@
 		"arrest_count": 101,
 		"reports": {
 			"summary": {
-				"command": "CRITICAL RESPONSE COMMAND",
-				"assignment_date": "12/9/2026",
+				"command": "HEADQUARTERS SECURITY UNIT",
+				"assignment_date": "12/24/2026",
 				"ethnicity": "ASIAN",
 				"rank_desc": "POLICE OFFICER",
 				"shield_no": "27727",
@@ -6543,7 +6543,7 @@
 				}
 			]
 		},
-		"command": "CRITICAL RESPONSE COMMAND"
+		"command": "HEADQUARTERS SECURITY UNIT"
 	},
 	{
 		"taxid": 939724,
@@ -6781,7 +6781,6 @@
 		"appt_date": "7/8/2015",
 		"recognition_count": 1,
 		"arrest_count": 52,
-		"command": "CO RESPONSE UNIT",
 		"reports": {
 			"summary": {
 				"command": "CO RESPONSE UNIT",
@@ -6813,7 +6812,8 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "CO RESPONSE UNIT"
 	},
 	{
 		"taxid": 933497,
@@ -6943,18 +6943,18 @@
 		"first_name": "KEVIN",
 		"last_name": "YIP",
 		"middle_initial": "",
-		"rank": "SERGEANT",
-		"shield_no": "5568",
+		"rank": "LIEUTENANT",
+		"shield_no": "",
 		"appt_date": "1/10/2007",
 		"recognition_count": 0,
 		"arrest_count": 197,
 		"reports": {
 			"summary": {
-				"command": "TRANSIT DISTRICT 33",
-				"assignment_date": "9/10/2026",
+				"command": "UNIFORMED PROMOTIONS TRN UNIT",
+				"assignment_date": "12/23/2026",
 				"ethnicity": "ASIAN",
-				"rank_desc": "SERGEANT",
-				"shield_no": "5568",
+				"rank_desc": "LIEUTENANT",
+				"shield_no": "",
 				"appt_date": "1/10/2007"
 			},
 			"ranks": [
@@ -6972,6 +6972,11 @@
 					"rank": "SERGEANT",
 					"date": "1/30/2025",
 					"shield_no": "5568"
+				},
+				{
+					"rank": "LIEUTENANT",
+					"date": "12/23/2026",
+					"shield_no": ""
 				}
 			],
 			"documents": [],
@@ -6985,7 +6990,7 @@
 			},
 			"awards": []
 		},
-		"command": "TRANSIT DISTRICT 33"
+		"command": "UNIFORMED PROMOTIONS TRN UNIT"
 	},
 	{
 		"taxid": 953591,
@@ -6998,7 +7003,6 @@
 		"appt_date": "7/11/2012",
 		"recognition_count": 1,
 		"arrest_count": 125,
-		"command": "PATROL BORO MAN NORTH",
 		"reports": {
 			"summary": {
 				"command": "PATROL BORO MAN NORTH",
@@ -7029,7 +7033,8 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "PATROL BORO MAN NORTH"
 	},
 	{
 		"taxid": 972320,
@@ -7734,7 +7739,6 @@
 		"appt_date": "1/7/2015",
 		"recognition_count": 3,
 		"arrest_count": 72,
-		"command": "PATROL SERVICES BUREAU",
 		"reports": {
 			"summary": {
 				"command": "PATROL SERVICES BUREAU",
@@ -7777,7 +7781,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "PATROL SERVICES BUREAU"
 	},
 	{
 		"taxid": 939812,
@@ -8038,7 +8043,6 @@
 		"appt_date": "1/8/2014",
 		"recognition_count": 5,
 		"arrest_count": 82,
-		"command": "INTEL CIS FIO PROGRAM",
 		"reports": {
 			"summary": {
 				"command": "INTEL CIS FIO PROGRAM",
@@ -8096,7 +8100,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "INTEL CIS FIO PROGRAM"
 	},
 	{
 		"taxid": 949816,
@@ -8352,7 +8357,6 @@
 		"appt_date": "7/9/2013",
 		"recognition_count": 0,
 		"arrest_count": 86,
-		"command": "BRONX COURT SECTION",
 		"reports": {
 			"summary": {
 				"command": "BRONX COURT SECTION",
@@ -8383,7 +8387,8 @@
 				"violation": 27
 			},
 			"awards": []
-		}
+		},
+		"command": "BRONX COURT SECTION"
 	},
 	{
 		"taxid": 981999,
@@ -8478,7 +8483,6 @@
 		"appt_date": "1/9/2013",
 		"recognition_count": 0,
 		"arrest_count": 122,
-		"command": "111 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "111 PRECINCT",
@@ -8509,7 +8513,8 @@
 				"violation": 3
 			},
 			"awards": []
-		}
+		},
+		"command": "111 PRECINCT"
 	},
 	{
 		"taxid": 962572,
@@ -8918,7 +8923,6 @@
 		"appt_date": "7/9/2014",
 		"recognition_count": 1,
 		"arrest_count": 71,
-		"command": "COMMUNITY OUTREACH DIVISION",
 		"reports": {
 			"summary": {
 				"command": "COMMUNITY OUTREACH DIVISION",
@@ -8959,7 +8963,8 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "COMMUNITY OUTREACH DIVISION"
 	},
 	{
 		"taxid": 980278,
@@ -10420,7 +10425,6 @@
 		"appt_date": "1/7/2015",
 		"recognition_count": 0,
 		"arrest_count": 67,
-		"command": "005 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "005 PRECINCT",
@@ -10445,7 +10449,8 @@
 				"misdemeanor": 53
 			},
 			"awards": []
-		}
+		},
+		"command": "005 PRECINCT"
 	},
 	{
 		"taxid": 949820,
@@ -10670,7 +10675,6 @@
 		"appt_date": "1/11/2010",
 		"recognition_count": 12,
 		"arrest_count": 329,
-		"command": "PATROL BORO MAN SOUTH",
 		"reports": {
 			"summary": {
 				"command": "PATROL BORO MAN SOUTH",
@@ -10756,7 +10760,8 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		}
+		},
+		"command": "PATROL BORO MAN SOUTH"
 	},
 	{
 		"taxid": 978842,
