@@ -945,6 +945,7 @@
 		"appt_date": "7/2/2018",
 		"recognition_count": 0,
 		"arrest_count": 21,
+		"command": "AVIATION UNIT",
 		"reports": {
 			"summary": {
 				"command": "AVIATION UNIT",
@@ -970,8 +971,7 @@
 				"violation": 1
 			},
 			"awards": []
-		},
-		"command": "AVIATION UNIT"
+		}
 	},
 	{
 		"taxid": 987380,
@@ -1013,6 +1013,7 @@
 		"appt_date": "4/15/2019",
 		"recognition_count": 0,
 		"arrest_count": 13,
+		"command": "CITYWIDE TRAFFIC TF",
 		"reports": {
 			"summary": {
 				"command": "CITYWIDE TRAFFIC TF",
@@ -1037,8 +1038,7 @@
 				"misdemeanor": 10
 			},
 			"awards": []
-		},
-		"command": "CITYWIDE TRAFFIC TF"
+		}
 	},
 	{
 		"taxid": 964567,
@@ -1995,7 +1995,6 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 13,
-		"command": "HOUSING PSA 2",
 		"reports": {
 			"summary": {
 				"command": "HOUSING PSA 2",
@@ -2020,7 +2019,8 @@
 				"misdemeanor": 8
 			},
 			"awards": []
-		}
+		},
+		"command": "HOUSING PSA 2"
 	},
 	{
 		"taxid": 985640,
@@ -4526,7 +4526,7 @@
 		"shield_no": "22696",
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
-		"arrest_count": 10,
+		"arrest_count": 11,
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 33",
@@ -7890,6 +7890,7 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 3,
 		"arrest_count": 128,
+		"command": "BRONX COURT SECTION",
 		"reports": {
 			"summary": {
 				"command": "BRONX COURT SECTION",
@@ -7934,8 +7935,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "BRONX COURT SECTION"
+		}
 	},
 	{
 		"taxid": 983327,
@@ -8290,6 +8290,7 @@
 		"appt_date": "10/7/2019",
 		"recognition_count": 0,
 		"arrest_count": 239,
+		"command": "081 DOMESTIC VIOLENCE SQUAD",
 		"reports": {
 			"summary": {
 				"command": "081 DOMESTIC VIOLENCE SQUAD",
@@ -8310,12 +8311,11 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 115,
+				"felony": 117,
 				"misdemeanor": 124
 			},
 			"awards": []
-		},
-		"command": "081 DOMESTIC VIOLENCE SQUAD"
+		}
 	},
 	{
 		"taxid": 925501,
@@ -12194,6 +12194,7 @@
 		"appt_date": "10/7/2019",
 		"recognition_count": 1,
 		"arrest_count": 27,
+		"command": "TRANSIT DISTRICT 34",
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 34",
@@ -12224,8 +12225,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "TRANSIT DISTRICT 34"
+		}
 	},
 	{
 		"taxid": 984469,
@@ -13885,7 +13885,7 @@
 		"shield_no": "3628",
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
-		"arrest_count": 18,
+		"arrest_count": 19,
 		"command": "018 PCT-MIDTOWN NO. PCT",
 		"reports": {
 			"summary": {
@@ -14004,6 +14004,7 @@
 		"appt_date": "8/20/2025",
 		"recognition_count": 0,
 		"arrest_count": 2,
+		"command": "TRANSIT DISTRICT 3",
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 3",
@@ -14028,8 +14029,7 @@
 				"misdemeanor": 1
 			},
 			"awards": []
-		},
-		"command": "TRANSIT DISTRICT 3"
+		}
 	},
 	{
 		"taxid": 985650,
@@ -14124,6 +14124,7 @@
 		"appt_date": "10/7/2015",
 		"recognition_count": 2,
 		"arrest_count": 262,
+		"command": "NARC BORO MANHATTAN NORTH",
 		"reports": {
 			"summary": {
 				"command": "NARC BORO MANHATTAN NORTH",
@@ -14185,8 +14186,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "NARC BORO MANHATTAN NORTH"
+		}
 	},
 	{
 		"taxid": 926981,
@@ -14841,7 +14841,9 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"felony": 1
+			},
 			"awards": []
 		},
 		"command": "046 PRECINCT"
@@ -15862,7 +15864,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 36,
-				"misdemeanor": 44,
+				"misdemeanor": 45,
 				"violation": 1
 			},
 			"awards": [

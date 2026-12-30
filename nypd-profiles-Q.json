@@ -10,7 +10,6 @@
 		"appt_date": "1/6/2020",
 		"recognition_count": 0,
 		"arrest_count": 3,
-		"command": "TRANSIT DISTRICT 23",
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 23",
@@ -34,7 +33,8 @@
 				"misdemeanor": 3
 			},
 			"awards": []
-		}
+		},
+		"command": "TRANSIT DISTRICT 23"
 	},
 	{
 		"taxid": 980124,
@@ -754,6 +754,7 @@
 		"appt_date": "7/11/2012",
 		"recognition_count": 5,
 		"arrest_count": 204,
+		"command": "123 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "123 PRECINCT",
@@ -801,8 +802,7 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		},
-		"command": "123 PRECINCT"
+		}
 	},
 	{
 		"taxid": 949516,
@@ -1043,6 +1043,7 @@
 		"appt_date": "7/11/2012",
 		"recognition_count": 8,
 		"arrest_count": 235,
+		"command": "GUN VIOLENCE REDUCTION SQUAD Z2",
 		"reports": {
 			"summary": {
 				"command": "GUN VIOLENCE REDUCTION SQUAD Z2",
@@ -1107,8 +1108,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "GUN VIOLENCE REDUCTION SQUAD Z2"
+		}
 	},
 	{
 		"taxid": 952133,
@@ -2558,6 +2558,7 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 1,
 		"arrest_count": 63,
+		"command": "CRITICAL RESPONSE COMMAND",
 		"reports": {
 			"summary": {
 				"command": "CRITICAL RESPONSE COMMAND",
@@ -2587,8 +2588,7 @@
 					"name": "EXCELLENT POLICE DUTY"
 				}
 			]
-		},
-		"command": "CRITICAL RESPONSE COMMAND"
+		}
 	},
 	{
 		"taxid": 970107,
@@ -2665,7 +2665,8 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 2
+				"felony": 2,
+				"misdemeanor": 1
 			},
 			"awards": []
 		},
@@ -3295,7 +3296,7 @@
 		"shield_no": "13921",
 		"appt_date": "4/15/2019",
 		"recognition_count": 15,
-		"arrest_count": 157,
+		"arrest_count": 158,
 		"reports": {
 			"summary": {
 				"command": "HOUSING PSA 7",
@@ -4108,6 +4109,11 @@
 					"rank": "POLICE OFFICER",
 					"date": "10/24/2018",
 					"shield_no": "1840"
+				},
+				{
+					"rank": "DETECTIVE",
+					"date": "12/23/2026",
+					"shield_no": "3220"
 				}
 			],
 			"documents": [],
@@ -6339,7 +6345,7 @@
 		"shield_no": "23357",
 		"appt_date": "4/30/2025",
 		"recognition_count": 0,
-		"arrest_count": 19,
+		"arrest_count": 20,
 		"reports": {
 			"summary": {
 				"command": "033 PRECINCT",
@@ -6360,7 +6366,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 6,
+				"felony": 7,
 				"misdemeanor": 13
 			},
 			"awards": []

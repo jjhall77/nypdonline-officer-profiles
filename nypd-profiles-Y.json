@@ -6743,6 +6743,7 @@
 		"appt_date": "4/13/2022",
 		"recognition_count": 0,
 		"arrest_count": 32,
+		"command": "025 PRECINCT",
 		"reports": {
 			"summary": {
 				"command": "025 PRECINCT",
@@ -6767,8 +6768,7 @@
 				"misdemeanor": 23
 			},
 			"awards": []
-		},
-		"command": "025 PRECINCT"
+		}
 	},
 	{
 		"taxid": 958265,
@@ -6904,6 +6904,7 @@
 		"appt_date": "10/24/2018",
 		"recognition_count": 0,
 		"arrest_count": 12,
+		"command": "FLEET SERVICES DIVISION",
 		"reports": {
 			"summary": {
 				"command": "FLEET SERVICES DIVISION",
@@ -6934,8 +6935,7 @@
 				"violation": 3
 			},
 			"awards": []
-		},
-		"command": "FLEET SERVICES DIVISION"
+		}
 	},
 	{
 		"taxid": 943973,
@@ -7431,6 +7431,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
+				"felony": 1,
 				"misdemeanor": 3
 			},
 			"awards": []
@@ -8815,7 +8816,7 @@
 		"shield_no": "27202",
 		"appt_date": "1/6/2020",
 		"recognition_count": 7,
-		"arrest_count": 223,
+		"arrest_count": 225,
 		"reports": {
 			"summary": {
 				"command": "120 PRECINCT",
@@ -8837,7 +8838,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 73,
-				"misdemeanor": 149,
+				"misdemeanor": 151,
 				"violation": 1
 			},
 			"awards": [
@@ -10635,7 +10636,7 @@
 		"shield_no": "17753",
 		"appt_date": "10/24/2018",
 		"recognition_count": 0,
-		"arrest_count": 183,
+		"arrest_count": 184,
 		"reports": {
 			"summary": {
 				"command": "PBMS COMMUNITY RESPONSE TEAM",
@@ -10812,6 +10813,7 @@
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
 		"arrest_count": 38,
+		"command": "HOUSING PSA 3",
 		"reports": {
 			"summary": {
 				"command": "HOUSING PSA 3",
@@ -10836,8 +10838,7 @@
 				"misdemeanor": 34
 			},
 			"awards": []
-		},
-		"command": "HOUSING PSA 3"
+		}
 	},
 	{
 		"taxid": 943978,
@@ -11039,7 +11040,6 @@
 		"appt_date": "1/6/2020",
 		"recognition_count": 0,
 		"arrest_count": 24,
-		"command": "LICENSE DIVISION",
 		"reports": {
 			"summary": {
 				"command": "LICENSE DIVISION",
@@ -11064,7 +11064,8 @@
 				"misdemeanor": 13
 			},
 			"awards": []
-		}
+		},
+		"command": "LICENSE DIVISION"
 	},
 	{
 		"taxid": 974668,
@@ -12040,6 +12041,7 @@
 		"appt_date": "1/9/2012",
 		"recognition_count": 11,
 		"arrest_count": 112,
+		"command": "INTEL CIS FIO PROGRAM",
 		"reports": {
 			"summary": {
 				"command": "INTEL CIS FIO PROGRAM",
@@ -12120,8 +12122,7 @@
 					"name": "MERITORIOUS POLICE DUTY"
 				}
 			]
-		},
-		"command": "INTEL CIS FIO PROGRAM"
+		}
 	},
 	{
 		"taxid": 962183,
